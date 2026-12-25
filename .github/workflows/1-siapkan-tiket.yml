@@ -1,0 +1,34 @@
+name: "1. Siapkan tiket"
+# Dijalankan ketua sekali di awal, lalu sekali lagi setelah semua undangan diterima.
+on:
+  workflow_dispatch:
+    inputs:
+      nama_2: {description: "Nama Anggota 2 (data dan ML klasik)", required: false}
+      github_2: {description: "Username GitHub Anggota 2", required: false}
+      nama_3: {description: "Nama Anggota 3 (sensor dan hardware)", required: false}
+      github_3: {description: "Username GitHub Anggota 3", required: false}
+permissions:
+  contents: write
+  issues: write
+concurrency: {group: siapkan}
+jobs:
+  siapkan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buat label, tonggak, tiket, dan dasbor
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NAMA_2: ${{ inputs.nama_2 }}
+          GITHUB_2: ${{ inputs.github_2 }}
+          NAMA_3: ${{ inputs.nama_3 }}
+          GITHUB_3: ${{ inputs.github_3 }}
+        run: python3 .github/scripts/pkl.py siapkan
+      - name: Simpan data tim
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manajemen/tim.json
+          git diff --cached --quiet || git commit -m "Perbarui data tim"
+          git pull --rebase
+          git push
