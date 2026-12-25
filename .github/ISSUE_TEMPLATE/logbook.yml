@@ -1,0 +1,52 @@
+name: Catatan harian logbook
+description: Isi setiap selesai bekerja. Cukup 3 menit, nanti otomatis masuk logbook bulanan.
+title: "Logbook "
+labels: ["logbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Isi di hari yang sama saat bekerja. Tulis apa adanya, termasuk kalau gagal.
+        Judul akan dirapikan otomatis, jadi tidak perlu diubah.
+  - type: input
+    attributes:
+      label: Tanggal kegiatan
+      description: Format HH-BB-TTTT
+      placeholder: "04-01-2027"
+    validations: {required: true}
+  - type: input
+    attributes:
+      label: Jam mulai
+      placeholder: "09:00"
+    validations: {required: true}
+  - type: input
+    attributes:
+      label: Jam selesai
+      placeholder: "12:00"
+    validations: {required: true}
+  - type: input
+    attributes:
+      label: Tiket yang dikerjakan
+      description: Kode tiket, ada di awal judul tiket
+      placeholder: "D-02"
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: Apa yang dikerjakan
+      description: "Rumus: kata kerja, objek, alat. Contoh: Menulis fungsi loadUciHar di MATLAB untuk membaca 9 sinyal mentah."
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: Hasilnya apa
+      description: "Sebut angka atau nama berkas. Contoh: Fungsi berjalan, ukuran data latih 7352 x 128 x 9."
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: Kendala dan cara mengatasinya
+      description: "Kalau tidak ada, tulis: Tidak ada."
+    validations: {required: true}
+  - type: textarea
+    attributes:
+      label: Bukti
+      description: "Link Pull Request, link berkas, atau seret screenshot ke kotak ini."
+    validations: {required: false}

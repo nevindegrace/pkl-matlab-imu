@@ -1,0 +1,7 @@
+* text=auto
+*.mlx -crlf -diff -merge
+*.mat -crlf -diff -merge
+*.fig -crlf -diff -merge
+*.pdf binary
+*.docx binary
+*.png binary

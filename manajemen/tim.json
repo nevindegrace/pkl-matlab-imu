@@ -1,0 +1,5 @@
+{
+  "1": {"nama": "Sandy", "github": "", "peran": "Ketua, deep learning dan integrasi"},
+  "2": {"nama": "Anggota 2", "github": "", "peran": "Data, ML klasik dan evaluasi"},
+  "3": {"nama": "Anggota 3", "github": "", "peran": "Sensor HP, pengujian lapangan dan hardware"}
+}

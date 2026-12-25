@@ -1,0 +1,10 @@
+# Dataset lengkap (diunduh sendiri, tidak masuk repo)
+UCI HAR Dataset/
+*.zip
+# Berkas sementara
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
+laporan/_tmp.html
+logbook/_tmp.html

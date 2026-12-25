@@ -1,0 +1,11 @@
+name: Lapor kendala
+description: Dipakai kalau masalahnya tidak terkait satu tiket tertentu.
+title: "Kendala: "
+labels: ["kendala"]
+body:
+  - type: textarea
+    attributes: {label: Apa yang terjadi, description: Tempel pesan error dan screenshot.}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Apa yang sudah dicoba}
+    validations: {required: true}
