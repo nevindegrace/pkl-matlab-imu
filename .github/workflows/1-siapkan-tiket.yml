@@ -3,10 +3,8 @@ name: "1. Siapkan tiket"
 on:
   workflow_dispatch:
     inputs:
-      nama_2: {description: "Nama Anggota 2 (data dan ML klasik)", required: false}
-      github_2: {description: "Username GitHub Anggota 2", required: false}
-      nama_3: {description: "Nama Anggota 3 (sensor dan hardware)", required: false}
-      github_3: {description: "Username GitHub Anggota 3", required: false}
+      github_2: {description: "Username GitHub Bimo", required: false}
+      github_3: {description: "Username GitHub Keiza", required: false}
 permissions:
   contents: write
   issues: write
@@ -19,9 +17,7 @@ jobs:
       - name: Buat label, tonggak, tiket, dan dasbor
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          NAMA_2: ${{ inputs.nama_2 }}
           GITHUB_2: ${{ inputs.github_2 }}
-          NAMA_3: ${{ inputs.nama_3 }}
           GITHUB_3: ${{ inputs.github_3 }}
         run: python3 .github/scripts/pkl.py siapkan
       - name: Simpan data tim
