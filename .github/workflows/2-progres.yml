@@ -1,0 +1,36 @@
+name: "2. Perbarui progres"
+# Berjalan sendiri setiap tiket dicentang, ditutup, atau catatan logbook masuk.
+on:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled]
+  push:
+    branches: [main]
+    paths: ["data/**"]   # rekaman baru ikut terhitung
+  schedule:
+    - cron: "0 23 * * *"   # setiap 06.00 WIB, supaya tiket telat ikut terbaca
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  cek-logbook:
+    if: >-
+      github.event_name == 'issues' &&
+      (github.event.action == 'opened' || github.event.action == 'edited') &&
+      contains(github.event.issue.labels.*.name, 'logbook')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NOMOR: ${{ github.event.issue.number }}
+        run: python3 .github/scripts/pkl.py cek-logbook "$NOMOR"
+  progres:
+    if: github.event_name != 'issues' || !contains(github.event.issue.labels.*.name, 'dasbor')
+    runs-on: ubuntu-latest
+    concurrency: {group: progres, cancel-in-progress: true}
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/pkl.py progres
