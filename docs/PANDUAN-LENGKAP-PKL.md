@@ -20,20 +20,20 @@ Submission dikirim paling lambat **Jumat 5 Maret 2027**, sebelum libur panjang N
 
 ## Jadwal
 
-| Minggu | Tanggal | Ketua (K) | Anggota 2 (D) | Anggota 3 (S) |
+| Minggu | Tanggal | Sandy (ketua) | Bimo | Keiza |
 | --- | --- | --- | --- | --- |
-| 1 | 4 sampai 10 Jan | Izin dan registrasi | Laptop dan dataset | Laptop dan MATLAB Mobile |
-| 2 | 11 sampai 17 Jan | Latihan GitHub, contoh CNN | Fungsi pembaca data | Protokol rekaman |
-| 3 | 18 sampai 24 Jan | Data untuk deep learning | Visualisasi data | Pengubah format rekaman |
-| 4 | 25 sampai 31 Jan | Training percobaan, **logbook Januari** | Baseline ML klasik | Rekaman gelombang 1 |
-| 5 | 1 sampai 7 Feb | Latih 1D CNN | Fitur buatan sendiri | Periksa mutu rekaman |
-| 6 | 8 sampai 14 Feb | Pilih model final | Alat penilai model | Rekaman gelombang 2 |
-| 7 | 15 sampai 21 Feb | Uji CNN di data HP | Uji ML klasik di data HP | Betulkan arah sumbu |
-| 8 | 22 sampai 28 Feb | Rakit main.mlx | Tes, **logbook Februari** | Grafik dan video demo |
-| 9 | 1 sampai 5 Mar | **Kirim ke MathWorks** | README | Uji salinan bersih |
+| 1 | 4 sampai 10 Jan | Izin dan registrasi | Laptop dan MATLAB Mobile | Laptop dan dataset |
+| 2 | 11 sampai 17 Jan | Latihan GitHub, contoh CNN | Protokol rekaman | Fungsi pembaca data |
+| 3 | 18 sampai 24 Jan | Data untuk deep learning | Pengubah format rekaman | Visualisasi data |
+| 4 | 25 sampai 31 Jan | Training percobaan, **logbook Januari** | Rekaman gelombang 1 | Baseline ML klasik |
+| 5 | 1 sampai 7 Feb | Latih 1D CNN | Periksa mutu rekaman | Fitur buatan sendiri |
+| 6 | 8 sampai 14 Feb | Pilih model final | Rekaman gelombang 2 | Alat penilai model |
+| 7 | 15 sampai 21 Feb | Uji CNN di data HP | Betulkan arah sumbu | Uji ML klasik di data HP |
+| 8 | 22 sampai 28 Feb | Rakit main.mlx | Grafik dan video demo | Tes, **logbook Februari** |
+| 9 | 1 sampai 5 Mar | **Kirim ke MathWorks** | Uji salinan bersih | README |
 | 10 | 6 sampai 15 Mar | Libur | Libur | Libur |
-| 11 | 16 sampai 21 Mar | Bab 1 dan 3 | Bab 2 dan 4 | Bab 3 dan 5 |
-| 12 | 22 sampai 28 Mar | **Laporan akhir** | Slide presentasi | **Logbook Maret** |
+| 11 | 16 sampai 21 Mar | Bab 1 dan 3 | Bab 3 dan 5 | Bab 2 dan 4 |
+| 12 | 22 sampai 28 Mar | **Laporan akhir** | **Logbook Maret** | Slide presentasi |
 | Cadangan | 29 sampai 31 Mar | Revisi dosen | Revisi dosen | Revisi dosen |
 
 Tanggal merah lain yang sudah diperhitungkan: 5 Januari (Isra Mikraj), 5 dan 6 Februari (Imlek), 25 dan 26 Maret (Wafat Yesus Kristus). [Sumber SKB libur 2027](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027)
@@ -47,8 +47,8 @@ Tanggal merah lain yang sudah diperhitungkan: 5 Januari (Isra Mikraj), 5 dan 6 F
 | MATLAB atau MATLAB Online | Menulis dan menjalankan kode | Lisensi kampus, atau versi basic gratis dengan batas jam | Semua |
 | Statistics and Machine Learning Toolbox | Model klasik dan grafik evaluasi | Ikut lisensi MATLAB | Semua |
 | Deep Learning Toolbox | 1D CNN dan BiLSTM | Ikut lisensi MATLAB | Semua, karena main.mlx memakainya |
-| MATLAB Mobile dan MATLAB Drive | Merekam sensor HP | Gratis | Semua, dikelola Anggota 3 |
-| Strap pinggang | Menahan HP saat merekam | Perkiraan Rp75.000, satu untuk bertiga | Anggota 3 |
+| MATLAB Mobile dan MATLAB Drive | Merekam sensor HP | Gratis | Semua, dikelola Bimo |
+| Strap pinggang | Menahan HP saat merekam | Perkiraan Rp75.000, satu untuk bertiga | Bimo |
 | Google Drive | Cadangan dan video | Gratis | Semua |
 
 ## Yang harus dipastikan sebelum 10 Januari
@@ -70,43 +70,43 @@ Tanggal merah lain yang sudah diperhitungkan: 5 Januari (Isra Mikraj), 5 dan 6 F
 - [Logbook](#logbook)
 - [Laporan akhir](#laporan-akhir)
 - [Tiket Januari 2027](#tiket-januari-2027)
-  - [K-01 Izin dosen, registrasi proyek, dan siapkan tim](#k-01-izin-dosen-registrasi-proyek-dan-siapkan-tim)
-  - [K-02 Latihan Pull Request dan jalankan contoh resmi 1D CNN](#k-02-latihan-pull-request-dan-jalankan-contoh-resmi-1d-cnn)
-  - [K-03 Siapkan data untuk deep learning](#k-03-siapkan-data-untuk-deep-learning)
-  - [K-04 Training percobaan pertama dan logbook Januari](#k-04-training-percobaan-pertama-dan-logbook-januari)
-  - [D-01 Siapkan laptop dan unduh dataset UCI HAR](#d-01-siapkan-laptop-dan-unduh-dataset-uci-har)
-  - [D-02 Tulis fungsi pembaca dataset](#d-02-tulis-fungsi-pembaca-dataset)
-  - [D-03 Lihat dan pahami datanya](#d-03-lihat-dan-pahami-datanya)
-  - [D-04 Baseline ML klasik dengan 561 fitur](#d-04-baseline-ml-klasik-dengan-561-fitur)
-  - [S-01 Siapkan laptop dan coba rekam dengan MATLAB Mobile](#s-01-siapkan-laptop-dan-coba-rekam-dengan-matlab-mobile)
-  - [S-02 Buat protokol rekaman dan tentukan posisi HP](#s-02-buat-protokol-rekaman-dan-tentukan-posisi-hp)
-  - [S-03 Ubah rekaman HP menjadi format dataset](#s-03-ubah-rekaman-hp-menjadi-format-dataset)
-  - [S-04 Rekam data gelombang 1 dari tiga orang](#s-04-rekam-data-gelombang-1-dari-tiga-orang)
+  - [Sandy-01 Izin dosen, registrasi proyek, dan siapkan tim](#sandy-01-izin-dosen-registrasi-proyek-dan-siapkan-tim)
+  - [Sandy-02 Latihan Pull Request dan jalankan contoh resmi 1D CNN](#sandy-02-latihan-pull-request-dan-jalankan-contoh-resmi-1d-cnn)
+  - [Sandy-03 Siapkan data untuk deep learning](#sandy-03-siapkan-data-untuk-deep-learning)
+  - [Sandy-04 Training percobaan pertama dan logbook Januari](#sandy-04-training-percobaan-pertama-dan-logbook-januari)
+  - [Bimo-01 Siapkan laptop dan coba rekam dengan MATLAB Mobile](#bimo-01-siapkan-laptop-dan-coba-rekam-dengan-matlab-mobile)
+  - [Bimo-02 Buat protokol rekaman dan tentukan posisi HP](#bimo-02-buat-protokol-rekaman-dan-tentukan-posisi-hp)
+  - [Bimo-03 Ubah rekaman HP menjadi format dataset](#bimo-03-ubah-rekaman-hp-menjadi-format-dataset)
+  - [Bimo-04 Rekam data gelombang 1 dari tiga orang](#bimo-04-rekam-data-gelombang-1-dari-tiga-orang)
+  - [Keiza-01 Siapkan laptop dan unduh dataset UCI HAR](#keiza-01-siapkan-laptop-dan-unduh-dataset-uci-har)
+  - [Keiza-02 Tulis fungsi pembaca dataset](#keiza-02-tulis-fungsi-pembaca-dataset)
+  - [Keiza-03 Lihat dan pahami datanya](#keiza-03-lihat-dan-pahami-datanya)
+  - [Keiza-04 Baseline ML klasik dengan 561 fitur](#keiza-04-baseline-ml-klasik-dengan-561-fitur)
 - [Tiket Februari 2027](#tiket-februari-2027)
-  - [K-05 Latih 1D CNN penuh](#k-05-latih-1d-cnn-penuh)
-  - [K-06 Bandingkan CNN dengan BiLSTM dan pilih model final](#k-06-bandingkan-cnn-dengan-bilstm-dan-pilih-model-final)
-  - [K-07 Uji model deep learning pada data HP](#k-07-uji-model-deep-learning-pada-data-hp)
-  - [K-08 Rakit main.mlx yang jalan sekali klik](#k-08-rakit-mainmlx-yang-jalan-sekali-klik)
-  - [D-05 Buat fitur sendiri dari sinyal mentah](#d-05-buat-fitur-sendiri-dari-sinyal-mentah)
-  - [D-06 Buat alat penilai model](#d-06-buat-alat-penilai-model)
-  - [D-07 Uji model klasik pada data HP dan buat tabel banding](#d-07-uji-model-klasik-pada-data-hp-dan-buat-tabel-banding)
-  - [D-08 Sampel data, tes otomatis, dan logbook Februari](#d-08-sampel-data-tes-otomatis-dan-logbook-februari)
-  - [S-05 Periksa mutu rekaman dan buat penguji otomatis](#s-05-periksa-mutu-rekaman-dan-buat-penguji-otomatis)
-  - [S-06 Rekam data gelombang 2](#s-06-rekam-data-gelombang-2)
-  - [S-07 Betulkan arah sumbu HP](#s-07-betulkan-arah-sumbu-hp)
-  - [S-08 Grafik garis waktu dan video demo](#s-08-grafik-garis-waktu-dan-video-demo)
+  - [Sandy-05 Latih 1D CNN penuh](#sandy-05-latih-1d-cnn-penuh)
+  - [Sandy-06 Bandingkan CNN dengan BiLSTM dan pilih model final](#sandy-06-bandingkan-cnn-dengan-bilstm-dan-pilih-model-final)
+  - [Sandy-07 Uji model deep learning pada data HP](#sandy-07-uji-model-deep-learning-pada-data-hp)
+  - [Sandy-08 Rakit main.mlx yang jalan sekali klik](#sandy-08-rakit-mainmlx-yang-jalan-sekali-klik)
+  - [Bimo-05 Periksa mutu rekaman dan buat penguji otomatis](#bimo-05-periksa-mutu-rekaman-dan-buat-penguji-otomatis)
+  - [Bimo-06 Rekam data gelombang 2](#bimo-06-rekam-data-gelombang-2)
+  - [Bimo-07 Betulkan arah sumbu HP](#bimo-07-betulkan-arah-sumbu-hp)
+  - [Bimo-08 Grafik garis waktu dan video demo](#bimo-08-grafik-garis-waktu-dan-video-demo)
+  - [Keiza-05 Buat fitur sendiri dari sinyal mentah](#keiza-05-buat-fitur-sendiri-dari-sinyal-mentah)
+  - [Keiza-06 Buat alat penilai model](#keiza-06-buat-alat-penilai-model)
+  - [Keiza-07 Uji model klasik pada data HP dan buat tabel banding](#keiza-07-uji-model-klasik-pada-data-hp-dan-buat-tabel-banding)
+  - [Keiza-08 Sampel data, tes otomatis, dan logbook Februari](#keiza-08-sampel-data-tes-otomatis-dan-logbook-februari)
 - [Tiket Maret 2027](#tiket-maret-2027)
-  - [K-09 Pemeriksaan akhir dan kirim ke MathWorks](#k-09-pemeriksaan-akhir-dan-kirim-ke-mathworks)
-  - [K-10 Pantau review dan tulis Bab 1 serta Bab 3](#k-10-pantau-review-dan-tulis-bab-1-serta-bab-3)
-  - [K-11 Gabungkan laporan akhir dan serahkan](#k-11-gabungkan-laporan-akhir-dan-serahkan)
-  - [D-09 Tulis README untuk reviewer](#d-09-tulis-readme-untuk-reviewer)
-  - [D-10 Tulis Bab 2 dan Bab 4](#d-10-tulis-bab-2-dan-bab-4)
-  - [D-11 Slide presentasi dan latihan](#d-11-slide-presentasi-dan-latihan)
-  - [S-09 Uji salinan bersih dan periksa privasi](#s-09-uji-salinan-bersih-dan-periksa-privasi)
-  - [S-10 Tulis bagian data dan hardware serta Bab 5](#s-10-tulis-bagian-data-dan-hardware-serta-bab-5)
-  - [S-11 Logbook Maret dan lampiran](#s-11-logbook-maret-dan-lampiran)
+  - [Sandy-09 Pemeriksaan akhir dan kirim ke MathWorks](#sandy-09-pemeriksaan-akhir-dan-kirim-ke-mathworks)
+  - [Sandy-10 Pantau review dan tulis Bab 1 serta Bab 3](#sandy-10-pantau-review-dan-tulis-bab-1-serta-bab-3)
+  - [Sandy-11 Gabungkan laporan akhir dan serahkan](#sandy-11-gabungkan-laporan-akhir-dan-serahkan)
+  - [Bimo-09 Uji salinan bersih dan periksa privasi](#bimo-09-uji-salinan-bersih-dan-periksa-privasi)
+  - [Bimo-10 Tulis bagian data dan hardware serta Bab 5](#bimo-10-tulis-bagian-data-dan-hardware-serta-bab-5)
+  - [Bimo-11 Logbook Maret dan lampiran](#bimo-11-logbook-maret-dan-lampiran)
+  - [Keiza-09 Tulis README untuk reviewer](#keiza-09-tulis-readme-untuk-reviewer)
+  - [Keiza-10 Tulis Bab 2 dan Bab 4](#keiza-10-tulis-bab-2-dan-bab-4)
+  - [Keiza-11 Slide presentasi dan latihan](#keiza-11-slide-presentasi-dan-latihan)
 - [Tiket opsional](#tiket-opsional)
-  - [S-11X Opsional: sensor Arduino dan MPU6050](#s-11x-opsional-sensor-arduino-dan-mpu6050)
+  - [Bimo-11X Opsional: sensor Arduino dan MPU6050](#bimo-11x-opsional-sensor-arduino-dan-mpu6050)
 - [Daftar sumber belajar](#daftar-sumber-belajar)
 
 # Membuat dan mengisi repo
@@ -147,11 +147,11 @@ Dikerjakan satu kali, sekitar 30 menit.
 
 1. Buka tab **Actions**. Kalau ada tombol untuk mengaktifkan workflow, klik.
 2. Di kiri, klik **1. Siapkan tiket**.
-3. Klik **Run workflow**, isi nama dan username kedua anggota, klik tombol hijau **Run workflow**.
+3. Klik **Run workflow**, isi username GitHub Bimo dan Keiza, klik tombol hijau **Run workflow**.
 4. Tunggu sekitar 2 menit sampai muncul centang hijau.
 5. Buka tab **Issues**. Ada 34 tiket (33 wajib dan 1 opsional) dan satu dasbor progres.
 
-Kalau undangan baru diterima setelah langkah ini, jalankan workflow yang sama sekali lagi. Tiket tidak akan dobel dan centang yang sudah ada tidak hilang. Yang diperbarui hanya nama dan penugasannya.
+Kalau undangan baru diterima setelah langkah ini, jalankan workflow yang sama sekali lagi. Tiket tidak akan dobel dan centang yang sudah ada tidak hilang. Yang diperbarui hanya nama, peran, dan penugasannya.
 
 Kalau workflow gagal dengan pesan izin, buka Settings, Actions, General, Workflow permissions, pilih **Read and write permissions**, simpan, lalu ulangi.
 
@@ -240,9 +240,9 @@ Setiap tiket mengikuti tujuh langkah yang sama.
 ## Mengerjakan satu tiket
 
 1. **Ambil versi terbaru.** Buka GitHub Desktop, pastikan Current Branch adalah `main`, klik **Fetch origin**, lalu **Pull origin** kalau muncul.
-2. **Buat branch.** Klik **Current Branch**, **New Branch**, beri nama kode tiket dan isi singkat, contoh `D-02-baca-dataset`.
+2. **Buat branch.** Klik **Current Branch**, **New Branch**, beri nama kode tiket dan isi singkat, contoh `Keiza-02-baca-dataset`.
 3. **Kerjakan** di MATLAB sesuai langkah tiket. Centang langkah yang selesai di halaman tiket.
-4. **Simpan versi.** Di GitHub Desktop, periksa daftar berkas yang berubah. Tulis ringkasan di kotak Summary, contoh `D-02 tambah fungsi loadUciHar`, klik **Commit**.
+4. **Simpan versi.** Di GitHub Desktop, periksa daftar berkas yang berubah. Tulis ringkasan di kotak Summary, contoh `Keiza-02 tambah fungsi loadUciHar`, klik **Commit**.
 5. **Unggah.** Klik **Publish branch** atau **Push origin**.
 6. **Minta diperiksa.** Klik **Create Pull Request**. Browser terbuka. Pada baris `Closes #`, tambahkan nomor tiket, contoh `Closes #6`. Pilih peninjau di kolom Reviewers, klik **Create pull request**.
 7. **Isi logbook** di hari yang sama.
@@ -251,7 +251,7 @@ Setelah PR digabung, tiket tertutup sendiri dan progresnya menjadi 100%.
 
 ## Memeriksa pekerjaan teman
 
-Anggota 2 memeriksa ketua, Anggota 3 memeriksa Anggota 2, dan ketua memeriksa Anggota 3. Dengan begitu setiap kode dipahami minimal dua orang.
+Keiza memeriksa Sandy, Bimo memeriksa Keiza, dan Sandy memeriksa Bimo. Dengan begitu setiap kode dipahami minimal dua orang.
 
 1. Di GitHub Desktop, klik **Current Branch**, tab **Pull Requests**, pilih PR teman.
 2. Jalankan kodenya di MATLAB, cocokkan dengan bagian Cara tahu sudah benar di tiket.
@@ -289,13 +289,13 @@ Proyek ini tidak mewajibkan hardware khusus. HP sudah berisi sensor IMU, jadi HP
 
 ## Dikerjakan satu orang atau bersama?
 
-**Satu penanggung jawab, tiga pelaksana rekaman.** Anggota 3 memegang alat, protokol, dan kode pembacaan sensor. Ketiga anggota tetap ikut merekam.
+**Satu penanggung jawab, tiga pelaksana rekaman.** Bimo memegang alat, protokol, dan kode pembacaan sensor. Ketiga anggota tetap ikut merekam.
 
 | Pekerjaan | Siapa | Alasan |
 | --- | --- | --- |
-| Pengaturan sensor, protokol, dan kode pembaca | Anggota 3 saja | Satu cara pakai. Kalau tiga orang mengatur sendiri, datanya tidak seragam |
+| Pengaturan sensor, protokol, dan kode pembaca | Bimo saja | Satu cara pakai. Kalau tiga orang mengatur sendiri, datanya tidak seragam |
 | Direkam saat bergerak | Ketiganya | Model perlu diuji pada orang yang berbeda |
-| Memeriksa kode pembaca | Ketua sebagai peninjau | Kalau Anggota 3 berhalangan, ada orang kedua yang paham |
+| Memeriksa kode pembaca | Sandy sebagai peninjau | Kalau Bimo berhalangan, ada orang kedua yang paham |
 
 ## Kesepakatan antarbagian
 
@@ -310,17 +310,17 @@ Hardware dan model dihubungkan oleh satu format. Selama format ini dipatuhi, sen
 
 ## Urutan integrasi
 
-1. Baca sensor saat diam. Salah satu sumbu harus sekitar 9,8 m/s^2 (S-01).
-2. Tentukan posisi dan arah pemasangan (S-02).
-3. Ubah ke format kesepakatan (S-03).
-4. Uji dengan penebak palsu, untuk memastikan jalurnya benar sebelum model dipasang (S-05).
-5. Betulkan arah sumbu (S-07).
-6. Pasang model asli (K-07 dan D-07).
-7. Rakit di main.mlx (K-08).
+1. Baca sensor saat diam. Salah satu sumbu harus sekitar 9,8 m/s^2 (Bimo-01).
+2. Tentukan posisi dan arah pemasangan (Bimo-02).
+3. Ubah ke format kesepakatan (Bimo-03).
+4. Uji dengan penebak palsu, untuk memastikan jalurnya benar sebelum model dipasang (Bimo-05).
+5. Betulkan arah sumbu (Bimo-07).
+6. Pasang model asli (Sandy-07 dan Keiza-07).
+7. Rakit di main.mlx (Sandy-08).
 
 ## Opsional: Arduino Uno dan MPU6050
 
-Dikerjakan di tiket S-11X, hanya kalau tiga syarat ini terpenuhi: tiket wajib Anggota 3 tidak ada yang telat, komponennya sudah ada, dan ketua setuju. Kalau ragu, lewati. Proyek tetap memenuhi requirement tanpa bagian ini.
+Dikerjakan di tiket Bimo-11X, hanya kalau tiga syarat ini terpenuhi: tiket wajib Bimo tidak ada yang telat, komponennya sudah ada, dan ketua setuju. Kalau ragu, lewati. Proyek tetap memenuhi requirement tanpa bagian ini.
 
 | Kaki MPU6050 | Arduino Uno |
 | --- | --- |
@@ -390,11 +390,11 @@ Setiap rekaman ditambah diam 5 detik di awal dan 5 detik di akhir. Bagian itu di
 
 | Bulan | Target | Batas | Tiket |
 | --- | --- | --- | --- |
-| Januari | Protokol siap, posisi HP benar, gelombang 1 selesai: 18 rekaman (3 orang x 6 gerakan) | 31 Januari | S-02, S-04 |
-| Februari, minggu 5 | Semua rekaman gelombang 1 lolos pemeriksaan mutu, yang rusak direkam ulang | 7 Februari | S-05 |
-| Februari, minggu 6 | Gelombang 2 selesai di hari dan tempat berbeda, total 36 rekaman | 14 Februari | S-06 |
-| Februari, minggu 8 | 3 rekaman campuran untuk demo, satu per orang | 28 Februari | S-08 |
-| Maret | Tidak ada rekaman baru. Data dikunci supaya angka di README dan laporan tidak berubah | 1 Maret | K-09 |
+| Januari | Protokol siap, posisi HP benar, gelombang 1 selesai: 18 rekaman (3 orang x 6 gerakan) | 31 Januari | Bimo-02, Bimo-04 |
+| Februari, minggu 5 | Semua rekaman gelombang 1 lolos pemeriksaan mutu, yang rusak direkam ulang | 7 Februari | Bimo-05 |
+| Februari, minggu 6 | Gelombang 2 selesai di hari dan tempat berbeda, total 36 rekaman | 14 Februari | Bimo-06 |
+| Februari, minggu 8 | 3 rekaman campuran untuk demo, satu per orang | 28 Februari | Bimo-08 |
+| Maret | Tidak ada rekaman baru. Data dikunci supaya angka di README dan laporan tidak berubah | 1 Maret | Sandy-09 |
 
 ## Berapa banyak data yang didapat
 
@@ -416,7 +416,7 @@ Jumlah ini dipakai untuk menguji dan memperbaiki arah sumbu, bukan untuk melatih
 - [ ] Besar gravitasi rata rata antara 0,9 dan 1,1 g
 - [ ] Hanya berisi satu gerakan
 
-Dasbor menghitung otomatis rekaman yang tercatat di metadata dan berkasnya ada. Mutu rekamannya tetap diperiksa di tiket S-05.
+Dasbor menghitung otomatis rekaman yang tercatat di metadata dan berkasnya ada. Mutu rekamannya tetap diperiksa di tiket Bimo-05.
 
 ## Rekaman campuran untuk demo
 
@@ -485,9 +485,9 @@ Tulis yang benar terjadi. Percobaan gagal tetap kerja yang sah, dan justru menun
 
 | Bulan | Penyusun | Catatan harian ditutup | Logbook selesai |
 | --- | --- | --- | --- |
-| Januari | Ketua (K-04) | 30 Januari | 31 Januari |
-| Februari | Anggota 2 (D-08) | 27 Februari | 28 Februari |
-| Maret | Anggota 3 (S-11) | 25 Maret | 26 Maret |
+| Januari | Sandy (Sandy-04) | 30 Januari | 31 Januari |
+| Februari | Keiza (Keiza-08) | 27 Februari | 28 Februari |
+| Maret | Bimo (Bimo-11) | 25 Maret | 26 Maret |
 
 1. **Kumpulkan.** Penyusun mengingatkan semua anggota melengkapi catatan harian.
 2. **Rapat evaluasi 1 jam.** Buka dasbor, bahas tiket yang telat, lalu isi `logbook/evaluasi/2027-01.md` bersama. Ada empat pertanyaan yang tinggal dijawab.
@@ -518,13 +518,13 @@ Hampir semua bahan sudah dibuat selama mengerjakan tiket. Penulis bab tinggal me
 
 | Bab | Berkas | Penulis | Bahan |
 | --- | --- | --- | --- |
-| 1 Pendahuluan | `laporan/01-pendahuluan.md` | Ketua | Deskripsi proyek MathWorks, K-01 |
-| 2 Tinjauan pustaka | `laporan/02-tinjauan-pustaka.md` | Anggota 2 | Paper UCI HAR, catatan Onramp |
-| 3 Metode, model | `laporan/03-metode.md` | Ketua | K-03, K-05, K-06, `docs/percobaan-model.md` |
-| 3 Metode, data | `laporan/03-metode.md` | Anggota 3 | S-02, S-03, S-07, protokol rekaman |
-| 4 Hasil | `laporan/04-hasil.md` | Anggota 2 | D-04, D-06, D-07, berkas CSV dan gambar |
-| 5 Penutup | `laporan/05-penutup.md` | Anggota 3 | Bab 1 dan Bab 4 |
-| Lampiran | `laporan/06-lampiran.md` | Anggota 3 | Link repo, video, bukti submission |
+| 1 Pendahuluan | `laporan/01-pendahuluan.md` | Sandy | Deskripsi proyek MathWorks, Sandy-01 |
+| 2 Tinjauan pustaka | `laporan/02-tinjauan-pustaka.md` | Keiza | Paper UCI HAR, catatan Onramp |
+| 3 Metode, model | `laporan/03-metode.md` | Sandy | Sandy-03, Sandy-05, Sandy-06, `docs/percobaan-model.md` |
+| 3 Metode, data | `laporan/03-metode.md` | Bimo | Bimo-02, Bimo-03, Bimo-07, protokol rekaman |
+| 4 Hasil | `laporan/04-hasil.md` | Keiza | Keiza-04, Keiza-06, Keiza-07, berkas CSV dan gambar |
+| 5 Penutup | `laporan/05-penutup.md` | Bimo | Bab 1 dan Bab 4 |
+| Lampiran | `laporan/06-lampiran.md` | Bimo | Link repo, video, bukti submission |
 
 ## Langkah penyusunan
 
@@ -551,12 +551,12 @@ Hampir semua bahan sudah dibuat selama mengerjakan tiket. Penulis bab tinggal me
 
 Setiap tiket ditutup dengan tiga langkah yang sama: hasil masuk GitHub atau bukti diunggah, peninjau menyetujui, dan logbook diisi. Ketiga langkah itu tercantum di setiap tiket di GitHub.
 
-## K-01 Izin dosen, registrasi proyek, dan siapkan tim
+## Sandy-01 Izin dosen, registrasi proyek, dan siapkan tim
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 4 Jan 2027 sampai **10 Jan 2027** (minggu 1) |
 | **Perkiraan waktu** | 8 jam |
 | **Harus selesai dulu** | tidak ada, bisa langsung dikerjakan |
@@ -588,15 +588,15 @@ Proyek resmi terdaftar atas nama tim, dosen setuju, dan semua anggota bisa masuk
 
 Screenshot izin dosen dan email konfirmasi, diunggah sebagai komentar. Tutup dulu nomor HP dan alamat email di gambarnya.
 
-## K-02 Latihan Pull Request dan jalankan contoh resmi 1D CNN
+## Sandy-02 Latihan Pull Request dan jalankan contoh resmi 1D CNN
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 11 Jan 2027 sampai **17 Jan 2027** (minggu 2) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-01 |
+| **Harus selesai dulu** | Sandy-01 |
 | **Platform** | MATLAB, Deep Learning Toolbox, GitHub Desktop |
 
 ### Tujuan
@@ -627,15 +627,15 @@ web("https://www.mathworks.com/help/deeplearning/ug/sequence-classification-usin
 
 `docs/catatan-cnn.md` lewat Pull Request.
 
-## K-03 Siapkan data untuk deep learning
+## Sandy-03 Siapkan data untuk deep learning
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 18 Jan 2027 sampai **24 Jan 2027** (minggu 3) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-02, K-02 |
+| **Harus selesai dulu** | Keiza-02, Sandy-02 |
 | **Platform** | MATLAB, Deep Learning Toolbox |
 
 ### Tujuan
@@ -692,15 +692,15 @@ summary(d.TVal)                         % keenam aktivitas harus ada
 
 Dua fungsi di atas lewat Pull Request.
 
-## K-04 Training percobaan pertama dan logbook Januari
+## Sandy-04 Training percobaan pertama dan logbook Januari
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 25 Jan 2027 sampai **31 Jan 2027** (minggu 4) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-03 |
+| **Harus selesai dulu** | Sandy-03 |
 | **Platform** | MATLAB, Deep Learning Toolbox, GitHub Actions |
 
 ### Tujuan
@@ -746,12 +746,219 @@ toc
 
 `src/percobaanCnn.m`, screenshot grafik training, dan PDF logbook Januari di folder `logbook`.
 
-## D-01 Siapkan laptop dan unduh dataset UCI HAR
+## Bimo-01 Siapkan laptop dan coba rekam dengan MATLAB Mobile
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
+| **Dikerjakan** | 4 Jan 2027 sampai **10 Jan 2027** (minggu 1) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | tidak ada, bisa langsung dikerjakan |
+| **Platform** | MATLAB, MATLAB Mobile di HP, MATLAB Drive, GitHub Desktop |
+
+### Tujuan
+
+HP bisa merekam gerakan dan hasilnya bisa dibuka di laptop. HP adalah hardware utama proyek ini, karena sensor IMU sudah ada di dalamnya.
+
+### Langkah
+
+- [ ] Ikuti persiapan anggota (bab Mulai dari nol) sampai selesai
+- [ ] Selesaikan kursus gratis MATLAB Onramp di matlabacademy.mathworks.com (sekitar 2 jam)
+- [ ] Pasang aplikasi MATLAB Mobile dari Play Store atau App Store, login dengan akun MathWorks
+- [ ] Buka menu Sensors. Nyalakan hanya Acceleration dan Angular Velocity
+- [ ] Pastikan Position dalam keadaan mati, supaya lokasi kamu tidak ikut terekam
+- [ ] Atur Sample Rate menjadi 50 Hz, pilih simpan sebagai log, nyalakan Auto Upload
+- [ ] Taruh HP di meja, tekan Start, tunggu 30 detik, tekan Stop
+- [ ] Buka drive.mathworks.com, masuk ke folder MobileSensorData, unduh berkas `sensorlog_...mat`
+- [ ] Buka berkas itu di MATLAB:
+
+```matlab
+S = load("sensorlog_20270105_100000.mat");   % ganti dengan nama berkas kamu
+whos -file sensorlog_20270105_100000.mat
+head(S.Acceleration)
+```
+
+- [ ] Tulis nama variabel dan nama kolom yang muncul di komentar tiket, karena dipakai di tiket Bimo-03
+
+### Cara tahu sudah benar
+
+- [ ] Ada variabel `Acceleration` dan `AngularVelocity`
+- [ ] Saat HP telentang di meja, nilai Z percepatan sekitar 9,8
+
+### Yang dikumpulkan
+
+Screenshot hasil `whos` dan `head` sebagai komentar tiket.
+
+## Bimo-02 Buat protokol rekaman dan tentukan posisi HP
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
+| **Dikerjakan** | 11 Jan 2027 sampai **17 Jan 2027** (minggu 2) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Bimo-01 |
+| **Platform** | MATLAB Mobile, strap pinggang, MATLAB |
+
+### Tujuan
+
+Aturan rekaman yang sama untuk ketiga anggota. Kalau posisi HP berubah ubah, model akan salah menebak walaupun modelnya bagus.
+
+### Langkah
+
+- [ ] Siapkan strap atau tas pinggang yang menahan HP dengan kuat
+- [ ] Pasang HP di pinggang dengan posisi miring (landscape), layar menghadap keluar
+- [ ] Berdiri diam 20 detik sambil merekam, lalu lihat rata rata tiap sumbu:
+
+```matlab
+S = load("sensorlog_berdiri.mat");
+mean(S.Acceleration{:,:}) / 9.80665     % tiga angka: x, y, z dalam satuan g
+```
+
+- [ ] Putar HP sampai pola angkanya mirip dataset. Dataset UCI HAR punya gravitasi di sumbu x saat berdiri, jadi angka pertama harus mendekati +1 dan dua angka lain mendekati 0. Cocokkan lagi dengan temuan tiket Keiza-03
+- [ ] Foto posisi HP yang benar tanpa memperlihatkan wajah, simpan sebagai `docs/gambar/posisi-hp.jpg`
+- [ ] Baca target data dan saran gerakan (bab Target pengambilan data dan saran gerakan), pakai sebagai dasar protokol
+- [ ] Tulis `docs/protokol-rekaman.md` berisi: foto posisi, pengaturan aplikasi, urutan rekam, aturan nama berkas, dan aturan keselamatan
+- [ ] Pakai urutan rekam ini: tekan Start, pasang HP, diam 5 detik, lakukan aktivitas 60 detik, diam 5 detik, tekan Stop
+- [ ] Pakai nama berkas ini: `P1_WALKING_s1.mat` artinya peserta P1, berjalan, sesi 1
+- [ ] Tulis aturan keselamatan: tangga dilalui pelan, satu tangan memegang pegangan, tidak merekam sendirian di tangga
+
+### Cara tahu sudah benar
+
+- [ ] Saat berdiri, angka x berada di antara 0,9 dan 1,1
+- [ ] Anggota lain bisa mengikuti protokol tanpa bertanya
+
+### Yang dikumpulkan
+
+`docs/protokol-rekaman.md` dan foto lewat Pull Request.
+
+## Bimo-03 Ubah rekaman HP menjadi format dataset
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
+| **Dikerjakan** | 18 Jan 2027 sampai **24 Jan 2027** (minggu 3) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Bimo-02 |
+| **Platform** | MATLAB |
+
+### Tujuan
+
+Fungsi penerjemah: rekaman HP masuk, potongan 128 x 6 keluar, dengan satuan dan urutan yang sama seperti dataset. Ini jembatan antara hardware dan model.
+
+### Langkah
+
+- [ ] Buat `src/preprocessPhoneLog.m`:
+
+```matlab
+function X = preprocessPhoneLog(matFile, R)
+% Rekaman MATLAB Mobile menjadi cell berisi window 128 x 6.
+% Kolom 1:3 gyro xyz (rad/s), kolom 4:6 percepatan xyz (g).
+% R = matriks 3x3 untuk membetulkan arah sumbu, bawaan: tidak diubah.
+    if nargin < 2, R = eye(3); end
+    S = load(matFile);
+    assert(isfield(S,"Acceleration") && isfield(S,"AngularVelocity"), ...
+        "Berkas harus berisi Acceleration dan AngularVelocity.")
+
+    tt = synchronize(rapikan(S.AngularVelocity), rapikan(S.Acceleration), ...
+        "regular", "linear", SampleRate=50);
+    M = rmmissing(tt{:,:});
+    M(:,1:3) = M(:,1:3) * R';
+    M(:,4:6) = M(:,4:6) * R' / 9.80665;      % m/s^2 menjadi g
+
+    buang = 5 * 50;                          % 5 detik awal dan akhir
+    M = M(buang+1:end-buang, :);
+    panjang = 128;  langkah = 64;            % 2,56 detik, overlap 50%
+    n = floor((size(M,1) - panjang) / langkah) + 1;
+    assert(n >= 1, "Rekaman terlalu pendek, minimal sekitar 15 detik.")
+    X = cell(n, 1);
+    for i = 1:n
+        awal = (i-1)*langkah + 1;
+        X{i} = M(awal:awal+panjang-1, :);
+    end
+end
+
+function tt = rapikan(tt)
+% Urutkan waktu dan buang waktu kembar
+    tt = sortrows(tt);
+    [~, unik] = unique(tt.Properties.RowTimes);
+    tt = tt(unik, :);
+end
+```
+
+- [ ] Uji dengan rekaman berdiri dari tiket Bimo-02:
+
+```matlab
+addpath("src")
+X = preprocessPhoneLog("sensorlog_berdiri.mat");
+size(X{1})          % harus 128 6
+mean(X{1})          % kolom 4 mendekati 1, kolom lain mendekati 0
+```
+
+- [ ] Kalau nama variabel di HP kamu berbeda, sesuaikan dan tulis perubahannya di komentar
+- [ ] Jelaskan ke anggota lain: kenapa percepatan dibagi 9,80665 dan kenapa 5 detik awal dibuang
+
+### Cara tahu sudah benar
+
+- [ ] Ukuran potongan 128 x 6
+- [ ] Rata rata percepatan total sekitar 1 g: `norm(mean(X{1}(:,4:6)))`
+
+### Yang dikumpulkan
+
+`src/preprocessPhoneLog.m` lewat Pull Request, dengan screenshot hasil uji.
+
+## Bimo-04 Rekam data gelombang 1 dari tiga orang
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
+| **Dikerjakan** | 25 Jan 2027 sampai **31 Jan 2027** (minggu 4) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Bimo-02, Bimo-03 |
+| **Platform** | MATLAB Mobile, strap pinggang, MATLAB Drive |
+
+### Tujuan
+
+18 rekaman: 3 orang x 6 aktivitas x 1 sesi. Semua anggota ikut direkam, supaya data berasal dari orang yang berbeda.
+
+### Langkah
+
+- [ ] Baca cara melakukan tiap gerakan di target data dan saran gerakan (bab Target pengambilan data dan saran gerakan)
+- [ ] Jadwalkan satu hari merekam bersama, sekitar 2 jam
+- [ ] Minta izin lisan kedua anggota bahwa data geraknya akan masuk repo publik dengan nama samaran P1, P2, P3
+- [ ] Periksa Sample Rate 50 Hz dan Position mati di setiap HP
+- [ ] Rekam WALKING, SITTING, STANDING, LAYING masing masing 60 detik
+- [ ] Rekam WALKING_UPSTAIRS dan WALKING_DOWNSTAIRS minimal 30 detik per rekaman. Tangganya pendek? Berhentilah di atas dan buat rekaman baru, jangan berputar di tengah rekaman
+- [ ] Unduh semua berkas, ganti nama mengikuti protokol, simpan di `data/rekaman`
+- [ ] Isi `data/metadata_rekaman.csv` memakai Excel atau Google Sheets, satu baris per berkas, dengan kolom persis seperti ini:
+
+```
+file,aktivitas,orang,sesi,catatan
+P1_WALKING_s1.mat,WALKING,P1,1,lantai keramik
+P1_SITTING_s1.mat,SITTING,P1,1,kursi kantor
+```
+
+- [ ] Uji tiap berkas dengan `preprocessPhoneLog`. Yang gagal direkam ulang di hari yang sama
+
+### Cara tahu sudah benar
+
+- [ ] Ada 18 berkas dan 18 baris metadata
+- [ ] Semua berkas lolos `preprocessPhoneLog` tanpa error
+- [ ] Setelah Pull Request digabung, dasbor menampilkan capaian data 18 dari 36
+
+### Yang dikumpulkan
+
+Berkas rekaman dan metadata lewat Pull Request.
+
+## Keiza-01 Siapkan laptop dan unduh dataset UCI HAR
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
 | **Dikerjakan** | 4 Jan 2027 sampai **10 Jan 2027** (minggu 1) |
 | **Perkiraan waktu** | 8 jam |
 | **Harus selesai dulu** | tidak ada, bisa langsung dikerjakan |
@@ -781,15 +988,15 @@ Laptop siap dipakai dan dataset sudah terbuka di komputer. Dataset ini berisi re
 
 Screenshot hasil `ver` dan isi folder dataset, sebagai komentar tiket.
 
-## D-02 Tulis fungsi pembaca dataset
+## Keiza-02 Tulis fungsi pembaca dataset
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
 | **Dikerjakan** | 11 Jan 2027 sampai **17 Jan 2027** (minggu 2) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-01 |
+| **Harus selesai dulu** | Keiza-01 |
 | **Platform** | MATLAB |
 
 ### Tujuan
@@ -798,7 +1005,7 @@ Satu fungsi yang memuat seluruh dataset. Semua anggota memakai fungsi ini, jadi 
 
 ### Langkah
 
-- [ ] Buat branch baru bernama `D-02-baca-dataset` di GitHub Desktop
+- [ ] Buat branch baru bernama `Keiza-02-baca-dataset` di GitHub Desktop
 - [ ] Di MATLAB, klik New Script, ketik kode ini, simpan sebagai `src/loadUciHar.m`:
 
 ```matlab
@@ -850,20 +1057,20 @@ any(isnan(train.signals), "all")   % harus 0
 
 `src/loadUciHar.m` lewat Pull Request, dengan screenshot hasil uji.
 
-## D-03 Lihat dan pahami datanya
+## Keiza-03 Lihat dan pahami datanya
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
 | **Dikerjakan** | 18 Jan 2027 sampai **24 Jan 2027** (minggu 3) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-02 |
+| **Harus selesai dulu** | Keiza-02 |
 | **Platform** | MATLAB |
 
 ### Tujuan
 
-Gambar yang menunjukkan bentuk sinyal tiap aktivitas, dan jawaban sumbu mana yang membawa gravitasi. Jawaban ini menentukan cara memasang HP di tiket S-02.
+Gambar yang menunjukkan bentuk sinyal tiap aktivitas, dan jawaban sumbu mana yang membawa gravitasi. Jawaban ini menentukan cara memasang HP di tiket Bimo-02.
 
 ### Langkah
 
@@ -897,7 +1104,7 @@ array2table(rata, VariableNames=["x","y","z"], RowNames=aktivitas)
 
 - [ ] Jalankan, lalu simpan tabel rata rata yang muncul
 - [ ] Jawab di komentar tiket: saat STANDING, sumbu mana yang mendekati 1 g? Saat LAYING, sumbu mana?
-- [ ] Beri tahu penanggung jawab S-02 hasilnya di hari yang sama
+- [ ] Beri tahu penanggung jawab Bimo-02 hasilnya di hari yang sama
 - [ ] Tulis 3 sampai 5 kalimat pengamatan: aktivitas mana yang sinyalnya paling mirip, dan kenapa
 
 ### Cara tahu sudah benar
@@ -909,15 +1116,15 @@ array2table(rata, VariableNames=["x","y","z"], RowNames=aktivitas)
 
 `src/eksplorasi.m`, dua gambar, dan jawaban di komentar.
 
-## D-04 Baseline ML klasik dengan 561 fitur
+## Keiza-04 Baseline ML klasik dengan 561 fitur
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
 | **Dikerjakan** | 25 Jan 2027 sampai **31 Jan 2027** (minggu 4) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-02 |
+| **Harus selesai dulu** | Keiza-02 |
 | **Platform** | MATLAB, Statistics and Machine Learning Toolbox |
 
 ### Tujuan
@@ -963,226 +1170,19 @@ writetable(hasil, "laporan/hasil-561.csv")
 
 `src/baseline561.m`, `laporan/hasil-561.csv`, dan tiga gambar confusion matrix.
 
-## S-01 Siapkan laptop dan coba rekam dengan MATLAB Mobile
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
-| **Dikerjakan** | 4 Jan 2027 sampai **10 Jan 2027** (minggu 1) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | tidak ada, bisa langsung dikerjakan |
-| **Platform** | MATLAB, MATLAB Mobile di HP, MATLAB Drive, GitHub Desktop |
-
-### Tujuan
-
-HP bisa merekam gerakan dan hasilnya bisa dibuka di laptop. HP adalah hardware utama proyek ini, karena sensor IMU sudah ada di dalamnya.
-
-### Langkah
-
-- [ ] Ikuti persiapan anggota (bab Mulai dari nol) sampai selesai
-- [ ] Selesaikan kursus gratis MATLAB Onramp di matlabacademy.mathworks.com (sekitar 2 jam)
-- [ ] Pasang aplikasi MATLAB Mobile dari Play Store atau App Store, login dengan akun MathWorks
-- [ ] Buka menu Sensors. Nyalakan hanya Acceleration dan Angular Velocity
-- [ ] Pastikan Position dalam keadaan mati, supaya lokasi kamu tidak ikut terekam
-- [ ] Atur Sample Rate menjadi 50 Hz, pilih simpan sebagai log, nyalakan Auto Upload
-- [ ] Taruh HP di meja, tekan Start, tunggu 30 detik, tekan Stop
-- [ ] Buka drive.mathworks.com, masuk ke folder MobileSensorData, unduh berkas `sensorlog_...mat`
-- [ ] Buka berkas itu di MATLAB:
-
-```matlab
-S = load("sensorlog_20270105_100000.mat");   % ganti dengan nama berkas kamu
-whos -file sensorlog_20270105_100000.mat
-head(S.Acceleration)
-```
-
-- [ ] Tulis nama variabel dan nama kolom yang muncul di komentar tiket, karena dipakai di tiket S-03
-
-### Cara tahu sudah benar
-
-- [ ] Ada variabel `Acceleration` dan `AngularVelocity`
-- [ ] Saat HP telentang di meja, nilai Z percepatan sekitar 9,8
-
-### Yang dikumpulkan
-
-Screenshot hasil `whos` dan `head` sebagai komentar tiket.
-
-## S-02 Buat protokol rekaman dan tentukan posisi HP
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
-| **Dikerjakan** | 11 Jan 2027 sampai **17 Jan 2027** (minggu 2) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-01 |
-| **Platform** | MATLAB Mobile, strap pinggang, MATLAB |
-
-### Tujuan
-
-Aturan rekaman yang sama untuk ketiga anggota. Kalau posisi HP berubah ubah, model akan salah menebak walaupun modelnya bagus.
-
-### Langkah
-
-- [ ] Siapkan strap atau tas pinggang yang menahan HP dengan kuat
-- [ ] Pasang HP di pinggang dengan posisi miring (landscape), layar menghadap keluar
-- [ ] Berdiri diam 20 detik sambil merekam, lalu lihat rata rata tiap sumbu:
-
-```matlab
-S = load("sensorlog_berdiri.mat");
-mean(S.Acceleration{:,:}) / 9.80665     % tiga angka: x, y, z dalam satuan g
-```
-
-- [ ] Putar HP sampai pola angkanya mirip dataset. Dataset UCI HAR punya gravitasi di sumbu x saat berdiri, jadi angka pertama harus mendekati +1 dan dua angka lain mendekati 0. Cocokkan lagi dengan temuan tiket D-03
-- [ ] Foto posisi HP yang benar tanpa memperlihatkan wajah, simpan sebagai `docs/gambar/posisi-hp.jpg`
-- [ ] Baca target data dan saran gerakan (bab Target pengambilan data dan saran gerakan), pakai sebagai dasar protokol
-- [ ] Tulis `docs/protokol-rekaman.md` berisi: foto posisi, pengaturan aplikasi, urutan rekam, aturan nama berkas, dan aturan keselamatan
-- [ ] Pakai urutan rekam ini: tekan Start, pasang HP, diam 5 detik, lakukan aktivitas 60 detik, diam 5 detik, tekan Stop
-- [ ] Pakai nama berkas ini: `P1_WALKING_s1.mat` artinya Anggota 1, berjalan, sesi 1
-- [ ] Tulis aturan keselamatan: tangga dilalui pelan, satu tangan memegang pegangan, tidak merekam sendirian di tangga
-
-### Cara tahu sudah benar
-
-- [ ] Saat berdiri, angka x berada di antara 0,9 dan 1,1
-- [ ] Anggota lain bisa mengikuti protokol tanpa bertanya
-
-### Yang dikumpulkan
-
-`docs/protokol-rekaman.md` dan foto lewat Pull Request.
-
-## S-03 Ubah rekaman HP menjadi format dataset
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
-| **Dikerjakan** | 18 Jan 2027 sampai **24 Jan 2027** (minggu 3) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-02 |
-| **Platform** | MATLAB |
-
-### Tujuan
-
-Fungsi penerjemah: rekaman HP masuk, potongan 128 x 6 keluar, dengan satuan dan urutan yang sama seperti dataset. Ini jembatan antara hardware dan model.
-
-### Langkah
-
-- [ ] Buat `src/preprocessPhoneLog.m`:
-
-```matlab
-function X = preprocessPhoneLog(matFile, R)
-% Rekaman MATLAB Mobile menjadi cell berisi window 128 x 6.
-% Kolom 1:3 gyro xyz (rad/s), kolom 4:6 percepatan xyz (g).
-% R = matriks 3x3 untuk membetulkan arah sumbu, bawaan: tidak diubah.
-    if nargin < 2, R = eye(3); end
-    S = load(matFile);
-    assert(isfield(S,"Acceleration") && isfield(S,"AngularVelocity"), ...
-        "Berkas harus berisi Acceleration dan AngularVelocity.")
-
-    tt = synchronize(rapikan(S.AngularVelocity), rapikan(S.Acceleration), ...
-        "regular", "linear", SampleRate=50);
-    M = rmmissing(tt{:,:});
-    M(:,1:3) = M(:,1:3) * R';
-    M(:,4:6) = M(:,4:6) * R' / 9.80665;      % m/s^2 menjadi g
-
-    buang = 5 * 50;                          % 5 detik awal dan akhir
-    M = M(buang+1:end-buang, :);
-    panjang = 128;  langkah = 64;            % 2,56 detik, overlap 50%
-    n = floor((size(M,1) - panjang) / langkah) + 1;
-    assert(n >= 1, "Rekaman terlalu pendek, minimal sekitar 15 detik.")
-    X = cell(n, 1);
-    for i = 1:n
-        awal = (i-1)*langkah + 1;
-        X{i} = M(awal:awal+panjang-1, :);
-    end
-end
-
-function tt = rapikan(tt)
-% Urutkan waktu dan buang waktu kembar
-    tt = sortrows(tt);
-    [~, unik] = unique(tt.Properties.RowTimes);
-    tt = tt(unik, :);
-end
-```
-
-- [ ] Uji dengan rekaman berdiri dari tiket S-02:
-
-```matlab
-addpath("src")
-X = preprocessPhoneLog("sensorlog_berdiri.mat");
-size(X{1})          % harus 128 6
-mean(X{1})          % kolom 4 mendekati 1, kolom lain mendekati 0
-```
-
-- [ ] Kalau nama variabel di HP kamu berbeda, sesuaikan dan tulis perubahannya di komentar
-- [ ] Jelaskan ke anggota lain: kenapa percepatan dibagi 9,80665 dan kenapa 5 detik awal dibuang
-
-### Cara tahu sudah benar
-
-- [ ] Ukuran potongan 128 x 6
-- [ ] Rata rata percepatan total sekitar 1 g: `norm(mean(X{1}(:,4:6)))`
-
-### Yang dikumpulkan
-
-`src/preprocessPhoneLog.m` lewat Pull Request, dengan screenshot hasil uji.
-
-## S-04 Rekam data gelombang 1 dari tiga orang
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
-| **Dikerjakan** | 25 Jan 2027 sampai **31 Jan 2027** (minggu 4) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-02, S-03 |
-| **Platform** | MATLAB Mobile, strap pinggang, MATLAB Drive |
-
-### Tujuan
-
-18 rekaman: 3 orang x 6 aktivitas x 1 sesi. Semua anggota ikut direkam, supaya data berasal dari orang yang berbeda.
-
-### Langkah
-
-- [ ] Baca cara melakukan tiap gerakan di target data dan saran gerakan (bab Target pengambilan data dan saran gerakan)
-- [ ] Jadwalkan satu hari merekam bersama, sekitar 2 jam
-- [ ] Minta izin lisan kedua anggota bahwa data geraknya akan masuk repo publik dengan nama samaran P1, P2, P3
-- [ ] Periksa Sample Rate 50 Hz dan Position mati di setiap HP
-- [ ] Rekam WALKING, SITTING, STANDING, LAYING masing masing 60 detik
-- [ ] Rekam WALKING_UPSTAIRS dan WALKING_DOWNSTAIRS minimal 30 detik per rekaman. Tangganya pendek? Berhentilah di atas dan buat rekaman baru, jangan berputar di tengah rekaman
-- [ ] Unduh semua berkas, ganti nama mengikuti protokol, simpan di `data/rekaman`
-- [ ] Isi `data/metadata_rekaman.csv` memakai Excel atau Google Sheets, satu baris per berkas, dengan kolom persis seperti ini:
-
-```
-file,aktivitas,orang,sesi,catatan
-P1_WALKING_s1.mat,WALKING,P1,1,lantai keramik
-P1_SITTING_s1.mat,SITTING,P1,1,kursi kantor
-```
-
-- [ ] Uji tiap berkas dengan `preprocessPhoneLog`. Yang gagal direkam ulang di hari yang sama
-
-### Cara tahu sudah benar
-
-- [ ] Ada 18 berkas dan 18 baris metadata
-- [ ] Semua berkas lolos `preprocessPhoneLog` tanpa error
-- [ ] Setelah Pull Request digabung, dasbor menampilkan capaian data 18 dari 36
-
-### Yang dikumpulkan
-
-Berkas rekaman dan metadata lewat Pull Request.
-
 # Tiket Februari 2027
 
 Penutup setiap tiket sama seperti bulan Januari.
 
-## K-05 Latih 1D CNN penuh
+## Sandy-05 Latih 1D CNN penuh
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 1 Feb 2027 sampai **7 Feb 2027** (minggu 5) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-04 |
+| **Harus selesai dulu** | Sandy-04 |
 | **Platform** | MATLAB, Deep Learning Toolbox |
 
 ### Tujuan
@@ -1244,15 +1244,15 @@ save("models/cnn1d_6kanal.mat", "net", "classNames", "kanalDipakai")
 
 `src/trainCnn.m`, model, dan tabel percobaan.
 
-## K-06 Bandingkan CNN dengan BiLSTM dan pilih model final
+## Sandy-06 Bandingkan CNN dengan BiLSTM dan pilih model final
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 8 Feb 2027 sampai **14 Feb 2027** (minggu 6) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-05, D-06 |
+| **Harus selesai dulu** | Sandy-05, Keiza-06 |
 | **Platform** | MATLAB, Deep Learning Toolbox |
 
 ### Tujuan
@@ -1275,7 +1275,7 @@ layers = [
 - [ ] Coba dua perubahan pada CNN, satu per satu: jumlah filter 64 dan 128, lalu learning rate 0.0005
 - [ ] Catat semua percobaan di `docs/percobaan-model.md`, termasuk yang hasilnya jelek
 - [ ] Pilih model dari akurasi validasi, bukan akurasi tes. Data tes hanya dibuka sekali di akhir supaya hasilnya jujur
-- [ ] Nilai model terpilih dengan `evaluateModel` dari tiket D-06
+- [ ] Nilai model terpilih dengan `evaluateModel` dari tiket Keiza-06
 - [ ] Simpan model final di `models/cnn1d_6kanal.mat`, tulis alasan pemilihan dalam 3 kalimat
 
 ### Cara tahu sudah benar
@@ -1287,15 +1287,15 @@ layers = [
 
 `src/trainBilstm.m`, model final, tabel percobaan.
 
-## K-07 Uji model deep learning pada data HP
+## Sandy-07 Uji model deep learning pada data HP
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 15 Feb 2027 sampai **21 Feb 2027** (minggu 7) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-06, S-06 |
+| **Harus selesai dulu** | Sandy-06, Bimo-06 |
 | **Platform** | MATLAB |
 
 ### Tujuan
@@ -1316,8 +1316,8 @@ writetable(T, "laporan/hp-cnn-awal.csv")
 ```
 
 - [ ] Tulis aktivitas yang paling baik dan paling buruk
-- [ ] Bahas dengan penanggung jawab S-07 apakah penyebabnya arah sumbu
-- [ ] Setelah matriks R dari S-07 siap, ulangi dengan `ujiRekaman(prediktor, R)` dan simpan `laporan/hp-cnn-akhir.csv`
+- [ ] Bahas dengan penanggung jawab Bimo-07 apakah penyebabnya arah sumbu
+- [ ] Setelah matriks R dari Bimo-07 siap, ulangi dengan `ujiRekaman(prediktor, R)` dan simpan `laporan/hp-cnn-akhir.csv`
 - [ ] Laporkan angka sesi 2 sebagai hasil utama, sesuai aturan di protokol
 - [ ] Kalau masih jelek, tulis apa adanya. Penurunan yang dijelaskan dengan baik tetap bernilai
 
@@ -1330,15 +1330,15 @@ writetable(T, "laporan/hp-cnn-awal.csv")
 
 Dua tabel hasil dan ringkasan 5 kalimat.
 
-## K-08 Rakit main.mlx yang jalan sekali klik
+## Sandy-08 Rakit main.mlx yang jalan sekali klik
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 22 Feb 2027 sampai **28 Feb 2027** (minggu 8) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-07, D-08 |
+| **Harus selesai dulu** | Sandy-07, Keiza-08 |
 | **Platform** | MATLAB Live Editor |
 
 ### Tujuan
@@ -1347,7 +1347,7 @@ Reviewer membuka satu berkas, menekan Run, dan langsung melihat hasil tanpa meng
 
 ### Langkah
 
-- [ ] Tunggu `data/sample/uci_sample.mat` dari D-08, targetnya Rabu 24 Februari
+- [ ] Tunggu `data/sample/uci_sample.mat` dari Keiza-08, targetnya Rabu 24 Februari
 - [ ] Di MATLAB pilih New, Live Script, simpan sebagai `main.mlx` di folder utama
 - [ ] Isi dengan:
 
@@ -1381,230 +1381,15 @@ plotTimeline(prediktor(X), "Rekaman HP: berjalan")
 
 `main.mlx` lewat Pull Request.
 
-## D-05 Buat fitur sendiri dari sinyal mentah
+## Bimo-05 Periksa mutu rekaman dan buat penguji otomatis
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 1 Feb 2027 sampai **7 Feb 2027** (minggu 5) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-04 |
-| **Platform** | MATLAB, Statistics and Machine Learning Toolbox |
-
-### Tujuan
-
-Model klasik yang bisa dipakai di data HP. Rekaman HP tidak punya 561 fitur siap pakai, jadi fiturnya harus kita hitung sendiri.
-
-### Langkah
-
-- [ ] Buat `src/extractFeatures.m`:
-
-```matlab
-function F = extractFeatures(signals)
-% N x 128 x C menjadi N x 4C: rata rata, simpangan baku, RMS, rentang
-    N = size(signals, 1);
-    ringkas = @(A) reshape(A, N, []);
-    F = [ringkas(mean(signals, 2)), ringkas(std(signals, 0, 2)), ...
-         ringkas(sqrt(mean(signals.^2, 2))), ...
-         ringkas(max(signals, [], 2) - min(signals, [], 2))];
-end
-```
-
-- [ ] Latih dan simpan:
-
-```matlab
-addpath("src"); rng(1)
-train = loadUciHar("UCI HAR Dataset", "train");
-test  = loadUciHar("UCI HAR Dataset", "test");
-kanal = 4:9;
-Ftr = extractFeatures(train.signals(:,:,kanal));
-Fte = extractFeatures(test.signals(:,:,kanal));
-size(Ftr)                                   % harus 7352 24
-mdlFitur = compact(fitcensemble(Ftr, train.labels, Method="Bag", NumLearningCycles=100));
-akurasi = mean(predict(mdlFitur, Fte) == test.labels)
-save("models/ensemble_fitur.mat", "mdlFitur", "kanal")
-```
-
-- [ ] Bandingkan akurasinya dengan hasil 561 fitur di tiket D-04
-- [ ] Coba tambah satu fitur pilihanmu, misalnya median atau energi. Catat apakah akurasi naik
-
-### Cara tahu sudah benar
-
-- [ ] Ukuran fitur 7352 x 24
-- [ ] Ukuran berkas model di bawah 50 MB
-
-### Yang dikumpulkan
-
-`src/extractFeatures.m`, model, dan perbandingan akurasi di komentar.
-
-## D-06 Buat alat penilai model
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
-| **Dikerjakan** | 8 Feb 2027 sampai **14 Feb 2027** (minggu 6) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-05 |
-| **Platform** | MATLAB |
-
-### Tujuan
-
-Satu fungsi penilai yang dipakai untuk semua model, supaya perbandingannya adil. Selesaikan fungsi ini paling lambat Rabu 10 Februari karena ditunggu tiket K-06.
-
-Analogi: precision menjawab "dari semua yang ditebak berjalan, berapa yang benar berjalan". Recall menjawab "dari semua yang benar berjalan, berapa yang berhasil ditemukan".
-
-### Langkah
-
-- [ ] Buat `src/evaluateModel.m`:
-
-```matlab
-function [ringkasan, akurasi] = evaluateModel(yBenar, yTebak, judul)
-    kelas = categories(yBenar);
-    n = numel(kelas);
-    C = zeros(n);
-    for i = 1:n
-        for j = 1:n
-            C(i,j) = sum(yBenar == kelas{i} & yTebak == kelas{j});
-        end
-    end
-    benar = diag(C);
-    precision = benar ./ sum(C, 1)';
-    recall    = benar ./ sum(C, 2);
-    f1        = 2 * precision .* recall ./ (precision + recall);
-    akurasi   = sum(benar) / numel(yBenar);
-    ringkasan = table(string(kelas), precision, recall, f1, sum(C,2), ...
-        VariableNames=["aktivitas","precision","recall","f1","jumlah"]);
-    figure
-    confusionchart(yBenar, yTebak, RowSummary="row-normalized");
-    title(sprintf("%s, akurasi %.2f%%", judul, 100*akurasi))
-end
-```
-
-- [ ] Uji dengan contoh kecil yang bisa dihitung tangan:
-
-```matlab
-a = categorical(["X";"X";"Y";"Y"]);
-b = categorical(["X";"Y";"Y";"Y"]);
-[r, ak] = evaluateModel(a, b, "Uji")    % akurasi 0.75, recall X 0.5, precision Y 0.6667
-```
-
-- [ ] Nilai model `ensemble_fitur` pada data tes, simpan gambar ke `laporan/gambar/cm-ensemble.png`
-- [ ] Tulis arti hasilnya dalam bahasa awam, 3 sampai 5 kalimat
-
-### Cara tahu sudah benar
-
-- [ ] Hasil contoh kecil sama dengan hitungan tangan
-
-### Yang dikumpulkan
-
-`src/evaluateModel.m`, gambar, dan penjelasan.
-
-## D-07 Uji model klasik pada data HP dan buat tabel banding
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
-| **Dikerjakan** | 15 Feb 2027 sampai **21 Feb 2027** (minggu 7) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-06, S-06 |
-| **Platform** | MATLAB |
-
-### Tujuan
-
-Tabel yang membandingkan ML klasik dan deep learning, di dataset dan di data HP.
-
-### Langkah
-
-- [ ] Jalankan model klasik pada rekaman HP:
-
-```matlab
-addpath("src")
-load("models/ensemble_fitur.mat", "mdlFitur")
-keTensor  = @(X) permute(cat(3, X{:}), [3 1 2]);          % cell menjadi N x 128 x 6
-prediktor = @(X) predict(mdlFitur, extractFeatures(keTensor(X)));
-T = ujiRekaman(prediktor);
-groupsummary(T, "aktivitas", "mean", "akurasi")
-writetable(T, "laporan/hp-ensemble-awal.csv")
-```
-
-- [ ] Setelah matriks R dari S-07 siap, ulangi dengan `ujiRekaman(prediktor, R)`, simpan `laporan/hp-ensemble-akhir.csv`
-- [ ] Ukur kecepatan kedua model dengan `timeit` untuk 1 window
-- [ ] Susun `laporan/perbandingan.csv` dengan kolom: model, akurasi dataset, akurasi HP sesi 2, ukuran berkas, waktu per window
-- [ ] Buat satu diagram batang dari tabel itu, simpan di `laporan/gambar/perbandingan.png`
-
-### Cara tahu sudah benar
-
-- [ ] Kedua model diuji pada rekaman yang sama persis
-- [ ] Setiap angka di tabel bisa dilacak ke berkas CSV
-
-### Yang dikumpulkan
-
-Tabel, diagram, dan kesimpulan 3 kalimat.
-
-## D-08 Sampel data, tes otomatis, dan logbook Februari
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
-| **Dikerjakan** | 22 Feb 2027 sampai **28 Feb 2027** (minggu 8) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-07, K-06 |
-| **Platform** | MATLAB, GitHub Actions |
-
-### Tujuan
-
-Sampel kecil untuk demo, satu tes cepat LULUS atau GAGAL, dan logbook Februari selesai.
-
-### Langkah
-
-- [ ] Buat sampel paling lambat Rabu 24 Februari, karena ditunggu K-08:
-
-```matlab
-addpath("src"); rng(1)
-d = siapkanDataDL("UCI HAR Dataset", 4:9);
-idx = randperm(numel(d.TTest), 300);
-XSample = d.XTest(idx);  TSample = d.TTest(idx);
-save("data/sample/uci_sample.mat", "XSample", "TSample")
-```
-
-- [ ] Buat `tests/verifyPipeline.m`. Ganti 0.85 dengan akurasi model kalian dikurangi 0.03:
-
-```matlab
-addpath("src")
-S = load("data/sample/uci_sample.mat");
-load("models/cnn1d_6kanal.mat", "net", "classNames")
-tebak = scores2label(minibatchpredict(net, S.XSample), classNames);
-akurasi = mean(tebak == S.TSample);
-assert(akurasi >= 0.85, "GAGAL: akurasi %.2f di bawah ambang", akurasi)
-disp("LULUS")
-```
-
-- [ ] Ingatkan semua anggota melengkapi catatan harian paling lambat 27 Februari
-- [ ] Pimpin rapat evaluasi, isi `logbook/evaluasi/2027-02.md`
-- [ ] Jalankan workflow "3. Susun logbook bulanan" untuk 2027-02, baca dan perbaiki, lalu serahkan ke ketua untuk dikirim ke dosen
-
-### Cara tahu sudah benar
-
-- [ ] Tes menampilkan LULUS di dua laptop berbeda
-- [ ] PDF logbook Februari lengkap
-
-### Yang dikumpulkan
-
-Sampel, tes, dan logbook Februari.
-
-## S-05 Periksa mutu rekaman dan buat penguji otomatis
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
-| **Dikerjakan** | 1 Feb 2027 sampai **7 Feb 2027** (minggu 5) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-04 |
+| **Harus selesai dulu** | Bimo-04 |
 | **Platform** | MATLAB |
 
 ### Tujuan
@@ -1668,15 +1453,15 @@ ujiRekaman(palsu)      % WALKING bernilai 1, aktivitas lain bernilai 0
 
 Dua berkas kode dan `laporan/cek-rekaman.csv`.
 
-## S-06 Rekam data gelombang 2
+## Bimo-06 Rekam data gelombang 2
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 8 Feb 2027 sampai **14 Feb 2027** (minggu 6) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-05 |
+| **Harus selesai dulu** | Bimo-05 |
 | **Platform** | MATLAB Mobile, strap pinggang, MATLAB |
 
 ### Tujuan
@@ -1685,7 +1470,7 @@ Dua berkas kode dan `laporan/cek-rekaman.csv`.
 
 ### Langkah
 
-- [ ] Baca hasil pemeriksaan S-05, tulis dua hal yang diperbaiki dari gelombang 1
+- [ ] Baca hasil pemeriksaan Bimo-05, tulis dua hal yang diperbaiki dari gelombang 1
 - [ ] Jadwalkan rekaman. Bulan puasa diperkirakan mulai pekan ini, jadi pilih waktu yang nyaman bagi semua
 - [ ] Rekam ulang 6 aktivitas untuk 3 orang, beri nama sesi `s2`
 - [ ] Pakai tempat berbeda kalau bisa, misalnya lantai lain atau tangga lain, dan tulis di kolom catatan
@@ -1703,20 +1488,20 @@ Dua berkas kode dan `laporan/cek-rekaman.csv`.
 
 Rekaman dan metadata lewat Pull Request.
 
-## S-07 Betulkan arah sumbu HP
+## Bimo-07 Betulkan arah sumbu HP
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 15 Feb 2027 sampai **21 Feb 2027** (minggu 7) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-06 |
+| **Harus selesai dulu** | Bimo-06 |
 | **Platform** | MATLAB |
 
 ### Tujuan
 
-Mencari dan membetulkan perbedaan arah antara HP kita dan HP di dataset. Selesaikan paling lambat Kamis 18 Februari karena ditunggu K-07 dan D-07.
+Mencari dan membetulkan perbedaan arah antara HP kita dan HP di dataset. Selesaikan paling lambat Kamis 18 Februari karena ditunggu Sandy-07 dan Keiza-07.
 
 Analogi: dataset ditulis dengan peta yang utaranya di atas, sedangkan HP kita bisa saja memegang peta miring. Matriks R memutar petanya.
 
@@ -1762,15 +1547,15 @@ det(R)                          % harus 1, artinya putaran murni
 
 `models/rotasi.mat`, gambar pembanding, dan penjelasan.
 
-## S-08 Grafik garis waktu dan video demo
+## Bimo-08 Grafik garis waktu dan video demo
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 22 Feb 2027 sampai **28 Feb 2027** (minggu 8) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-07, K-06 |
+| **Harus selesai dulu** | Bimo-07, Sandy-06 |
 | **Platform** | MATLAB, perekam layar, HP |
 
 ### Tujuan
@@ -1779,7 +1564,7 @@ Bukti yang mudah dipahami orang awam: grafik tebakan sepanjang waktu dan video p
 
 ### Langkah
 
-- [ ] Buat `src/plotTimeline.m` paling lambat Rabu 24 Februari, karena dipakai K-08:
+- [ ] Buat `src/plotTimeline.m` paling lambat Rabu 24 Februari, karena dipakai Sandy-08:
 
 ```matlab
 function plotTimeline(tebakan, judul)
@@ -1809,19 +1594,234 @@ end
 
 `src/plotTimeline.m`, gambar, dan link video.
 
+## Keiza-05 Buat fitur sendiri dari sinyal mentah
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 1 Feb 2027 sampai **7 Feb 2027** (minggu 5) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Keiza-04 |
+| **Platform** | MATLAB, Statistics and Machine Learning Toolbox |
+
+### Tujuan
+
+Model klasik yang bisa dipakai di data HP. Rekaman HP tidak punya 561 fitur siap pakai, jadi fiturnya harus kita hitung sendiri.
+
+### Langkah
+
+- [ ] Buat `src/extractFeatures.m`:
+
+```matlab
+function F = extractFeatures(signals)
+% N x 128 x C menjadi N x 4C: rata rata, simpangan baku, RMS, rentang
+    N = size(signals, 1);
+    ringkas = @(A) reshape(A, N, []);
+    F = [ringkas(mean(signals, 2)), ringkas(std(signals, 0, 2)), ...
+         ringkas(sqrt(mean(signals.^2, 2))), ...
+         ringkas(max(signals, [], 2) - min(signals, [], 2))];
+end
+```
+
+- [ ] Latih dan simpan:
+
+```matlab
+addpath("src"); rng(1)
+train = loadUciHar("UCI HAR Dataset", "train");
+test  = loadUciHar("UCI HAR Dataset", "test");
+kanal = 4:9;
+Ftr = extractFeatures(train.signals(:,:,kanal));
+Fte = extractFeatures(test.signals(:,:,kanal));
+size(Ftr)                                   % harus 7352 24
+mdlFitur = compact(fitcensemble(Ftr, train.labels, Method="Bag", NumLearningCycles=100));
+akurasi = mean(predict(mdlFitur, Fte) == test.labels)
+save("models/ensemble_fitur.mat", "mdlFitur", "kanal")
+```
+
+- [ ] Bandingkan akurasinya dengan hasil 561 fitur di tiket Keiza-04
+- [ ] Coba tambah satu fitur pilihanmu, misalnya median atau energi. Catat apakah akurasi naik
+
+### Cara tahu sudah benar
+
+- [ ] Ukuran fitur 7352 x 24
+- [ ] Ukuran berkas model di bawah 50 MB
+
+### Yang dikumpulkan
+
+`src/extractFeatures.m`, model, dan perbandingan akurasi di komentar.
+
+## Keiza-06 Buat alat penilai model
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 8 Feb 2027 sampai **14 Feb 2027** (minggu 6) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Keiza-05 |
+| **Platform** | MATLAB |
+
+### Tujuan
+
+Satu fungsi penilai yang dipakai untuk semua model, supaya perbandingannya adil. Selesaikan fungsi ini paling lambat Rabu 10 Februari karena ditunggu tiket Sandy-06.
+
+Analogi: precision menjawab "dari semua yang ditebak berjalan, berapa yang benar berjalan". Recall menjawab "dari semua yang benar berjalan, berapa yang berhasil ditemukan".
+
+### Langkah
+
+- [ ] Buat `src/evaluateModel.m`:
+
+```matlab
+function [ringkasan, akurasi] = evaluateModel(yBenar, yTebak, judul)
+    kelas = categories(yBenar);
+    n = numel(kelas);
+    C = zeros(n);
+    for i = 1:n
+        for j = 1:n
+            C(i,j) = sum(yBenar == kelas{i} & yTebak == kelas{j});
+        end
+    end
+    benar = diag(C);
+    precision = benar ./ sum(C, 1)';
+    recall    = benar ./ sum(C, 2);
+    f1        = 2 * precision .* recall ./ (precision + recall);
+    akurasi   = sum(benar) / numel(yBenar);
+    ringkasan = table(string(kelas), precision, recall, f1, sum(C,2), ...
+        VariableNames=["aktivitas","precision","recall","f1","jumlah"]);
+    figure
+    confusionchart(yBenar, yTebak, RowSummary="row-normalized");
+    title(sprintf("%s, akurasi %.2f%%", judul, 100*akurasi))
+end
+```
+
+- [ ] Uji dengan contoh kecil yang bisa dihitung tangan:
+
+```matlab
+a = categorical(["X";"X";"Y";"Y"]);
+b = categorical(["X";"Y";"Y";"Y"]);
+[r, ak] = evaluateModel(a, b, "Uji")    % akurasi 0.75, recall X 0.5, precision Y 0.6667
+```
+
+- [ ] Nilai model `ensemble_fitur` pada data tes, simpan gambar ke `laporan/gambar/cm-ensemble.png`
+- [ ] Tulis arti hasilnya dalam bahasa awam, 3 sampai 5 kalimat
+
+### Cara tahu sudah benar
+
+- [ ] Hasil contoh kecil sama dengan hitungan tangan
+
+### Yang dikumpulkan
+
+`src/evaluateModel.m`, gambar, dan penjelasan.
+
+## Keiza-07 Uji model klasik pada data HP dan buat tabel banding
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 15 Feb 2027 sampai **21 Feb 2027** (minggu 7) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Keiza-06, Bimo-06 |
+| **Platform** | MATLAB |
+
+### Tujuan
+
+Tabel yang membandingkan ML klasik dan deep learning, di dataset dan di data HP.
+
+### Langkah
+
+- [ ] Jalankan model klasik pada rekaman HP:
+
+```matlab
+addpath("src")
+load("models/ensemble_fitur.mat", "mdlFitur")
+keTensor  = @(X) permute(cat(3, X{:}), [3 1 2]);          % cell menjadi N x 128 x 6
+prediktor = @(X) predict(mdlFitur, extractFeatures(keTensor(X)));
+T = ujiRekaman(prediktor);
+groupsummary(T, "aktivitas", "mean", "akurasi")
+writetable(T, "laporan/hp-ensemble-awal.csv")
+```
+
+- [ ] Setelah matriks R dari Bimo-07 siap, ulangi dengan `ujiRekaman(prediktor, R)`, simpan `laporan/hp-ensemble-akhir.csv`
+- [ ] Ukur kecepatan kedua model dengan `timeit` untuk 1 window
+- [ ] Susun `laporan/perbandingan.csv` dengan kolom: model, akurasi dataset, akurasi HP sesi 2, ukuran berkas, waktu per window
+- [ ] Buat satu diagram batang dari tabel itu, simpan di `laporan/gambar/perbandingan.png`
+
+### Cara tahu sudah benar
+
+- [ ] Kedua model diuji pada rekaman yang sama persis
+- [ ] Setiap angka di tabel bisa dilacak ke berkas CSV
+
+### Yang dikumpulkan
+
+Tabel, diagram, dan kesimpulan 3 kalimat.
+
+## Keiza-08 Sampel data, tes otomatis, dan logbook Februari
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 22 Feb 2027 sampai **28 Feb 2027** (minggu 8) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Keiza-07, Sandy-06 |
+| **Platform** | MATLAB, GitHub Actions |
+
+### Tujuan
+
+Sampel kecil untuk demo, satu tes cepat LULUS atau GAGAL, dan logbook Februari selesai.
+
+### Langkah
+
+- [ ] Buat sampel paling lambat Rabu 24 Februari, karena ditunggu Sandy-08:
+
+```matlab
+addpath("src"); rng(1)
+d = siapkanDataDL("UCI HAR Dataset", 4:9);
+idx = randperm(numel(d.TTest), 300);
+XSample = d.XTest(idx);  TSample = d.TTest(idx);
+save("data/sample/uci_sample.mat", "XSample", "TSample")
+```
+
+- [ ] Buat `tests/verifyPipeline.m`. Ganti 0.85 dengan akurasi model kalian dikurangi 0.03:
+
+```matlab
+addpath("src")
+S = load("data/sample/uci_sample.mat");
+load("models/cnn1d_6kanal.mat", "net", "classNames")
+tebak = scores2label(minibatchpredict(net, S.XSample), classNames);
+akurasi = mean(tebak == S.TSample);
+assert(akurasi >= 0.85, "GAGAL: akurasi %.2f di bawah ambang", akurasi)
+disp("LULUS")
+```
+
+- [ ] Ingatkan semua anggota melengkapi catatan harian paling lambat 27 Februari
+- [ ] Pimpin rapat evaluasi, isi `logbook/evaluasi/2027-02.md`
+- [ ] Jalankan workflow "3. Susun logbook bulanan" untuk 2027-02, baca dan perbaiki, lalu serahkan ke ketua untuk dikirim ke dosen
+
+### Cara tahu sudah benar
+
+- [ ] Tes menampilkan LULUS di dua laptop berbeda
+- [ ] PDF logbook Februari lengkap
+
+### Yang dikumpulkan
+
+Sampel, tes, dan logbook Februari.
+
 # Tiket Maret 2027
 
 Penutup setiap tiket sama seperti bulan Januari.
 
-## K-09 Pemeriksaan akhir dan kirim ke MathWorks
+## Sandy-09 Pemeriksaan akhir dan kirim ke MathWorks
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 1 Mar 2027 sampai **5 Mar 2027** (minggu 9) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-08, D-09, S-09 |
+| **Harus selesai dulu** | Sandy-08, Keiza-09, Bimo-09 |
 | **Platform** | Browser, email registrasi, GitHub |
 
 ### Tujuan
@@ -1832,7 +1832,7 @@ Submission terkirim paling lambat Jumat 5 Maret, sebelum libur panjang Nyepi dan
 
 - [ ] Senin sampai Rabu: tinjau semua Pull Request yang masih terbuka
 - [ ] Kamis: rapat 1 jam. Tiap anggota menjelaskan satu berkas buatan anggota lain, karena reviewer bisa meminta penjelasan
-- [ ] Pastikan S-09 sudah menyatakan repo aman dan lolos uji salinan bersih
+- [ ] Pastikan Bimo-09 sudah menyatakan repo aman dan lolos uji salinan bersih
 - [ ] Buka repo dari mode penyamaran browser, pastikan README dan gambar tampil
 - [ ] Buka halaman proyek 232, klik tautan submission, isi dengan email yang sama seperti saat registrasi
 - [ ] Tulis nama lengkap ketiga anggota di formulir, supaya semuanya bisa menerima sertifikat
@@ -1849,15 +1849,15 @@ Submission terkirim paling lambat Jumat 5 Maret, sebelum libur panjang Nyepi dan
 
 Screenshot konfirmasi sebagai komentar tiket.
 
-## K-10 Pantau review dan tulis Bab 1 serta Bab 3
+## Sandy-10 Pantau review dan tulis Bab 1 serta Bab 3
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 16 Mar 2027 sampai **21 Mar 2027** (minggu 11) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-09 |
+| **Harus selesai dulu** | Sandy-09 |
 | **Platform** | Email, GitHub |
 
 ### Tujuan
@@ -1882,15 +1882,15 @@ Pertanyaan reviewer dijawab cepat, dan dua bab laporan selesai. Tidak ada tiket 
 
 Dua berkas bab lewat Pull Request.
 
-## K-11 Gabungkan laporan akhir dan serahkan
+## Sandy-11 Gabungkan laporan akhir dan serahkan
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Ketua (Sandy) (Ketua, deep learning dan integrasi) |
-| **Peninjau hasil** | Anggota 2 |
+| **Penanggung jawab** | Sandy (Ketua, fleksibel di hardware, sensor, dan data) |
+| **Peninjau hasil** | Keiza |
 | **Dikerjakan** | 22 Mar 2027 sampai **28 Mar 2027** (minggu 12) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-10, D-10, S-10, S-11 |
+| **Harus selesai dulu** | Sandy-10, Keiza-10, Bimo-10, Bimo-11 |
 | **Platform** | GitHub Actions, Word atau Google Docs |
 
 ### Tujuan
@@ -1899,7 +1899,7 @@ Satu dokumen laporan akhir berisi lima bab dan tiga logbook, siap ditandatangani
 
 ### Langkah
 
-- [ ] Pastikan logbook Maret dari S-11 sudah ada, targetnya Jumat 26 Maret
+- [ ] Pastikan logbook Maret dari Bimo-11 sudah ada, targetnya Jumat 26 Maret
 - [ ] Ikuti panduan laporan akhir (bab Laporan akhir)
 - [ ] Jalankan workflow "4. Gabung laporan akhir"
 - [ ] Periksa ringkasan workflow: jumlah tanda `[ISI: ...]` harus 0
@@ -1917,117 +1917,15 @@ Satu dokumen laporan akhir berisi lima bab dan tiga logbook, siap ditandatangani
 
 PDF laporan versi repo, tanpa data pribadi, dan bukti pengiriman ke dosen.
 
-## D-09 Tulis README untuk reviewer
+## Bimo-09 Uji salinan bersih dan periksa privasi
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
-| **Dikerjakan** | 1 Mar 2027 sampai **3 Mar 2027** (minggu 9) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-08, D-08 |
-| **Platform** | GitHub, MATLAB |
-
-### Tujuan
-
-README berbahasa Inggris yang membuat reviewer paham dan bisa menjalankan proyek dalam 5 menit. Selesai paling lambat Rabu 3 Maret.
-
-### Langkah
-
-- [ ] Salin isi `README.md` yang sekarang ke `docs/README-tim.md`, supaya panduan tim tidak hilang
-- [ ] Tulis `README.md` baru dengan judul bagian berikut: Project details, How to run, Demo/Results, Limitations, Reference, AI assistance
-- [ ] Baris pertama: `Solution to MATLAB and Simulink Challenge project 232 Human Motion Recognition Using IMUs`, beserta link program dan link proyek
-- [ ] How to run: versi MATLAB, daftar toolbox, cara clone, buka `main.mlx`, tekan Run, cara menjalankan `tests/verifyPipeline.m`
-- [ ] Results: tabel perbandingan dari D-07, confusion matrix, garis waktu, dan link video dari S-08
-- [ ] Limitations: tulis jujur hal yang belum bagus, misalnya kepekaan terhadap arah HP
-- [ ] Reference: UCI HAR (Anguita dkk. 2013), contoh MathWorks yang dipakai
-- [ ] AI assistance: sebut alat AI yang dipakai dan untuk bagian apa, sesuai kenyataan. Aturannya ada di [Generative AI Guidelines](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/wiki/Generative-AI-Guidelines)
-- [ ] Cocokkan setiap angka di README dengan hasil `main.mlx`
-
-### Cara tahu sudah benar
-
-- [ ] Semua gambar tampil di halaman GitHub
-- [ ] Orang yang belum pernah melihat proyek ini bisa menjalankannya hanya dari README
-
-### Yang dikumpulkan
-
-`README.md` lewat Pull Request.
-
-## D-10 Tulis Bab 2 dan Bab 4
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
-| **Dikerjakan** | 16 Mar 2027 sampai **21 Mar 2027** (minggu 11) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-07, K-09 |
-| **Platform** | GitHub |
-
-### Tujuan
-
-Bagian teori dan hasil laporan selesai, dengan angka yang bisa dilacak.
-
-### Langkah
-
-- [ ] Tulis `laporan/02-tinjauan-pustaka.md`: IMU, pengenalan aktivitas, ML klasik, 1D CNN, metrik penilaian. Minimal 5 sumber
-- [ ] Tulis `laporan/04-hasil.md`: hasil di dataset, hasil di data HP, perbandingan model, analisis kesalahan
-- [ ] Sisipkan gambar dari `laporan/gambar`, contoh penulisannya: `![Confusion matrix CNN](gambar/cm-cnn.png)`
-- [ ] Setiap gambar diberi nomor dan dijelaskan minimal 2 kalimat
-- [ ] Setiap angka dicocokkan dengan berkas CSV di folder `laporan`
-- [ ] Pakai kalimat sendiri. Kalau mengutip, tulis sumbernya
-
-### Cara tahu sudah benar
-
-- [ ] Angka di Bab 4 sama dengan angka di README
-- [ ] Tidak ada tanda `[ISI: ...]` tersisa
-
-### Yang dikumpulkan
-
-Dua berkas bab lewat Pull Request.
-
-## D-11 Slide presentasi dan latihan
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 2 (Data, ML klasik dan evaluasi) |
-| **Peninjau hasil** | Anggota 3 |
-| **Dikerjakan** | 22 Mar 2027 sampai **28 Mar 2027** (minggu 12) |
-| **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | D-10 |
-| **Platform** | Google Slides, PowerPoint, atau Canva |
-
-### Tujuan
-
-Presentasi 10 sampai 15 menit yang bisa dibawakan bertiga.
-
-### Langkah
-
-- [ ] Susun maksimal 12 slide: masalah, tujuan, cara kerja, data, model, hasil, data HP, demo, keterbatasan, kesimpulan
-- [ ] Satu slide satu pesan. Judul slide ditulis sebagai kalimat kesimpulan
-- [ ] Sisipkan video demo dari S-08 dan simpan juga salinan luring
-- [ ] Bagi waktu bicara sama rata untuk tiga orang
-- [ ] Buat daftar 10 pertanyaan yang mungkin muncul beserta jawabannya
-- [ ] Latihan dua kali sambil dihitung waktunya
-
-### Cara tahu sudah benar
-
-- [ ] Latihan kedua selesai dalam 15 menit
-- [ ] Setiap anggota bisa menjawab pertanyaan tentang bagian anggota lain
-
-### Yang dikumpulkan
-
-Berkas slide atau link, dan daftar pertanyaan jawaban.
-
-## S-09 Uji salinan bersih dan periksa privasi
-
-| | |
-| --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 1 Mar 2027 sampai **4 Mar 2027** (minggu 9) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | K-08, D-09 |
+| **Harus selesai dulu** | Sandy-08, Keiza-09 |
 | **Platform** | GitHub Desktop, MATLAB |
 
 ### Tujuan
@@ -2054,7 +1952,7 @@ end
 ```
 
 - [ ] Periksa ukuran berkas, tidak ada yang di atas 50 MB
-- [ ] Tulis kesimpulan di komentar K-09: aman atau belum
+- [ ] Tulis kesimpulan di komentar Sandy-09: aman atau belum
 
 ### Cara tahu sudah benar
 
@@ -2065,15 +1963,15 @@ end
 
 Daftar hasil pemeriksaan sebagai komentar tiket.
 
-## S-10 Tulis bagian data dan hardware serta Bab 5
+## Bimo-10 Tulis bagian data dan hardware serta Bab 5
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 16 Mar 2027 sampai **21 Mar 2027** (minggu 11) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-07, K-09 |
+| **Harus selesai dulu** | Bimo-07, Sandy-09 |
 | **Platform** | GitHub |
 
 ### Tujuan
@@ -2086,7 +1984,7 @@ Pembaca bisa mengulang cara kita merekam data, dan laporan punya kesimpulan yang
 - [ ] Sertakan foto posisi HP dan tabel 36 rekaman
 - [ ] Jelaskan perbaikan arah sumbu dan matriks R dengan bahasa sederhana
 - [ ] Tulis `laporan/05-penutup.md`: kesimpulan yang menjawab setiap tujuan di Bab 1, lalu saran pengembangan
-- [ ] Kalau tiket opsional S-11X dikerjakan, tulis hasilnya sebagai subbab tersendiri
+- [ ] Kalau tiket opsional Bimo-11X dikerjakan, tulis hasilnya sebagai subbab tersendiri
 
 ### Cara tahu sudah benar
 
@@ -2097,20 +1995,20 @@ Pembaca bisa mengulang cara kita merekam data, dan laporan punya kesimpulan yang
 
 Dua berkas bab lewat Pull Request.
 
-## S-11 Logbook Maret dan lampiran
+## Bimo-11 Logbook Maret dan lampiran
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 22 Mar 2027 sampai **26 Mar 2027** (minggu 12) |
 | **Perkiraan waktu** | 8 jam |
-| **Harus selesai dulu** | S-10 |
+| **Harus selesai dulu** | Bimo-10 |
 | **Platform** | GitHub Actions |
 
 ### Tujuan
 
-Logbook Maret selesai dan semua bukti tersimpan rapi. Selesai paling lambat Jumat 26 Maret karena dipakai K-11.
+Logbook Maret selesai dan semua bukti tersimpan rapi. Selesai paling lambat Jumat 26 Maret karena dipakai Sandy-11.
 
 ### Langkah
 
@@ -2131,17 +2029,119 @@ Logbook Maret selesai dan semua bukti tersimpan rapi. Selesai paling lambat Juma
 
 Logbook Maret, lampiran, dan cadangan repo.
 
-# Tiket opsional
-
-## S-11X Opsional: sensor Arduino dan MPU6050
+## Keiza-09 Tulis README untuk reviewer
 
 | | |
 | --- | --- |
-| **Penanggung jawab** | Anggota 3 (Sensor HP, pengujian lapangan dan hardware) |
-| **Peninjau hasil** | Ketua (Sandy) |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 1 Mar 2027 sampai **3 Mar 2027** (minggu 9) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Sandy-08, Keiza-08 |
+| **Platform** | GitHub, MATLAB |
+
+### Tujuan
+
+README berbahasa Inggris yang membuat reviewer paham dan bisa menjalankan proyek dalam 5 menit. Selesai paling lambat Rabu 3 Maret.
+
+### Langkah
+
+- [ ] Salin isi `README.md` yang sekarang ke `docs/README-tim.md`, supaya panduan tim tidak hilang
+- [ ] Tulis `README.md` baru dengan judul bagian berikut: Project details, How to run, Demo/Results, Limitations, Reference, AI assistance
+- [ ] Baris pertama: `Solution to MATLAB and Simulink Challenge project 232 Human Motion Recognition Using IMUs`, beserta link program dan link proyek
+- [ ] How to run: versi MATLAB, daftar toolbox, cara clone, buka `main.mlx`, tekan Run, cara menjalankan `tests/verifyPipeline.m`
+- [ ] Results: tabel perbandingan dari Keiza-07, confusion matrix, garis waktu, dan link video dari Bimo-08
+- [ ] Limitations: tulis jujur hal yang belum bagus, misalnya kepekaan terhadap arah HP
+- [ ] Reference: UCI HAR (Anguita dkk. 2013), contoh MathWorks yang dipakai
+- [ ] AI assistance: sebut alat AI yang dipakai dan untuk bagian apa, sesuai kenyataan. Aturannya ada di [Generative AI Guidelines](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub/wiki/Generative-AI-Guidelines)
+- [ ] Cocokkan setiap angka di README dengan hasil `main.mlx`
+
+### Cara tahu sudah benar
+
+- [ ] Semua gambar tampil di halaman GitHub
+- [ ] Orang yang belum pernah melihat proyek ini bisa menjalankannya hanya dari README
+
+### Yang dikumpulkan
+
+`README.md` lewat Pull Request.
+
+## Keiza-10 Tulis Bab 2 dan Bab 4
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 16 Mar 2027 sampai **21 Mar 2027** (minggu 11) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Keiza-07, Sandy-09 |
+| **Platform** | GitHub |
+
+### Tujuan
+
+Bagian teori dan hasil laporan selesai, dengan angka yang bisa dilacak.
+
+### Langkah
+
+- [ ] Tulis `laporan/02-tinjauan-pustaka.md`: IMU, pengenalan aktivitas, ML klasik, 1D CNN, metrik penilaian. Minimal 5 sumber
+- [ ] Tulis `laporan/04-hasil.md`: hasil di dataset, hasil di data HP, perbandingan model, analisis kesalahan
+- [ ] Sisipkan gambar dari `laporan/gambar`, contoh penulisannya: `![Confusion matrix CNN](gambar/cm-cnn.png)`
+- [ ] Setiap gambar diberi nomor dan dijelaskan minimal 2 kalimat
+- [ ] Setiap angka dicocokkan dengan berkas CSV di folder `laporan`
+- [ ] Pakai kalimat sendiri. Kalau mengutip, tulis sumbernya
+
+### Cara tahu sudah benar
+
+- [ ] Angka di Bab 4 sama dengan angka di README
+- [ ] Tidak ada tanda `[ISI: ...]` tersisa
+
+### Yang dikumpulkan
+
+Dua berkas bab lewat Pull Request.
+
+## Keiza-11 Slide presentasi dan latihan
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Keiza (Data) |
+| **Peninjau hasil** | Bimo |
+| **Dikerjakan** | 22 Mar 2027 sampai **28 Mar 2027** (minggu 12) |
+| **Perkiraan waktu** | 8 jam |
+| **Harus selesai dulu** | Keiza-10 |
+| **Platform** | Google Slides, PowerPoint, atau Canva |
+
+### Tujuan
+
+Presentasi 10 sampai 15 menit yang bisa dibawakan bertiga.
+
+### Langkah
+
+- [ ] Susun maksimal 12 slide: masalah, tujuan, cara kerja, data, model, hasil, data HP, demo, keterbatasan, kesimpulan
+- [ ] Satu slide satu pesan. Judul slide ditulis sebagai kalimat kesimpulan
+- [ ] Sisipkan video demo dari Bimo-08 dan simpan juga salinan luring
+- [ ] Bagi waktu bicara sama rata untuk tiga orang
+- [ ] Buat daftar 10 pertanyaan yang mungkin muncul beserta jawabannya
+- [ ] Latihan dua kali sambil dihitung waktunya
+
+### Cara tahu sudah benar
+
+- [ ] Latihan kedua selesai dalam 15 menit
+- [ ] Setiap anggota bisa menjawab pertanyaan tentang bagian anggota lain
+
+### Yang dikumpulkan
+
+Berkas slide atau link, dan daftar pertanyaan jawaban.
+
+# Tiket opsional
+
+## Bimo-11X Opsional: sensor Arduino dan MPU6050
+
+| | |
+| --- | --- |
+| **Penanggung jawab** | Bimo (Hardware dan sensor) |
+| **Peninjau hasil** | Sandy |
 | **Dikerjakan** | 15 Feb 2027 sampai **21 Mar 2027** (minggu 8) |
 | **Perkiraan waktu** | 12 jam |
-| **Harus selesai dulu** | S-06 |
+| **Harus selesai dulu** | Bimo-06 |
 | **Platform** | Arduino Uno, modul MPU6050, 4 kabel jumper, MATLAB Support Package for Arduino Hardware |
 
 ### Tujuan

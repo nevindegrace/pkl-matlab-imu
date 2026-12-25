@@ -5,9 +5,9 @@ Setiap tiket mengikuti tujuh langkah yang sama.
 ## Mengerjakan satu tiket
 
 1. **Ambil versi terbaru.** Buka GitHub Desktop, pastikan Current Branch adalah `main`, klik **Fetch origin**, lalu **Pull origin** kalau muncul.
-2. **Buat branch.** Klik **Current Branch**, **New Branch**, beri nama kode tiket dan isi singkat, contoh `D-02-baca-dataset`.
+2. **Buat branch.** Klik **Current Branch**, **New Branch**, beri nama kode tiket dan isi singkat, contoh `Keiza-02-baca-dataset`.
 3. **Kerjakan** di MATLAB sesuai langkah tiket. Centang langkah yang selesai di halaman tiket.
-4. **Simpan versi.** Di GitHub Desktop, periksa daftar berkas yang berubah. Tulis ringkasan di kotak Summary, contoh `D-02 tambah fungsi loadUciHar`, klik **Commit**.
+4. **Simpan versi.** Di GitHub Desktop, periksa daftar berkas yang berubah. Tulis ringkasan di kotak Summary, contoh `Keiza-02 tambah fungsi loadUciHar`, klik **Commit**.
 5. **Unggah.** Klik **Publish branch** atau **Push origin**.
 6. **Minta diperiksa.** Klik **Create Pull Request**. Browser terbuka. Pada baris `Closes #`, tambahkan nomor tiket, contoh `Closes #6`. Pilih peninjau di kolom Reviewers, klik **Create pull request**.
 7. **Isi logbook** di hari yang sama.
@@ -16,7 +16,7 @@ Setelah PR digabung, tiket tertutup sendiri dan progresnya menjadi 100%.
 
 ## Memeriksa pekerjaan teman
 
-Anggota 2 memeriksa ketua, Anggota 3 memeriksa Anggota 2, dan ketua memeriksa Anggota 3. Dengan begitu setiap kode dipahami minimal dua orang.
+Keiza memeriksa Sandy, Bimo memeriksa Keiza, dan Sandy memeriksa Bimo. Dengan begitu setiap kode dipahami minimal dua orang.
 
 1. Di GitHub Desktop, klik **Current Branch**, tab **Pull Requests**, pilih PR teman.
 2. Jalankan kodenya di MATLAB, cocokkan dengan bagian Cara tahu sudah benar di tiket.

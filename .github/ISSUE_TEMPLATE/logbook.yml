@@ -28,7 +28,7 @@ body:
     attributes:
       label: Tiket yang dikerjakan
       description: Kode tiket, ada di awal judul tiket
-      placeholder: "D-02"
+      placeholder: "Keiza-02"
     validations: {required: true}
   - type: textarea
     attributes:

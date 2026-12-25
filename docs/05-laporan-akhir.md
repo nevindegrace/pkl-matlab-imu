@@ -8,13 +8,13 @@ Hampir semua bahan sudah dibuat selama mengerjakan tiket. Penulis bab tinggal me
 
 | Bab | Berkas | Penulis | Bahan |
 | --- | --- | --- | --- |
-| 1 Pendahuluan | `laporan/01-pendahuluan.md` | Ketua | Deskripsi proyek MathWorks, K-01 |
-| 2 Tinjauan pustaka | `laporan/02-tinjauan-pustaka.md` | Anggota 2 | Paper UCI HAR, catatan Onramp |
-| 3 Metode, model | `laporan/03-metode.md` | Ketua | K-03, K-05, K-06, `docs/percobaan-model.md` |
-| 3 Metode, data | `laporan/03-metode.md` | Anggota 3 | S-02, S-03, S-07, protokol rekaman |
-| 4 Hasil | `laporan/04-hasil.md` | Anggota 2 | D-04, D-06, D-07, berkas CSV dan gambar |
-| 5 Penutup | `laporan/05-penutup.md` | Anggota 3 | Bab 1 dan Bab 4 |
-| Lampiran | `laporan/06-lampiran.md` | Anggota 3 | Link repo, video, bukti submission |
+| 1 Pendahuluan | `laporan/01-pendahuluan.md` | Sandy | Deskripsi proyek MathWorks, Sandy-01 |
+| 2 Tinjauan pustaka | `laporan/02-tinjauan-pustaka.md` | Keiza | Paper UCI HAR, catatan Onramp |
+| 3 Metode, model | `laporan/03-metode.md` | Sandy | Sandy-03, Sandy-05, Sandy-06, `docs/percobaan-model.md` |
+| 3 Metode, data | `laporan/03-metode.md` | Bimo | Bimo-02, Bimo-03, Bimo-07, protokol rekaman |
+| 4 Hasil | `laporan/04-hasil.md` | Keiza | Keiza-04, Keiza-06, Keiza-07, berkas CSV dan gambar |
+| 5 Penutup | `laporan/05-penutup.md` | Bimo | Bab 1 dan Bab 4 |
+| Lampiran | `laporan/06-lampiran.md` | Bimo | Link repo, video, bukti submission |
 
 ## Langkah penyusunan
 

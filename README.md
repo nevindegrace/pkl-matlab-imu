@@ -24,9 +24,9 @@ Gerakan → sensor HP → potongan 2,56 detik → model → tebakan aktivitas
 
 | Anggota | Peran | Tiket |
 | --- | --- | --- |
-| 1, ketua | Koordinasi, deep learning, integrasi, submission | K-01 sampai K-11 |
-| 2 | Dataset, ML klasik, evaluasi, README | D-01 sampai D-11 |
-| 3 | Sensor HP, rekaman, pengujian, hardware | S-01 sampai S-11 |
+| Sandy, ketua | Fleksibel di hardware, sensor, dan data. Memegang koordinasi, model, integrasi, submission | Sandy-01 sampai Sandy-11 |
+| Bimo | Hardware dan sensor: sensor HP, rekaman, pengujian | Bimo-01 sampai Bimo-11 |
+| Keiza | Data: dataset, ML klasik, evaluasi, README | Keiza-01 sampai Keiza-11 |
 
 Setiap orang mendapat 11 tiket dengan perkiraan 88 jam.
 

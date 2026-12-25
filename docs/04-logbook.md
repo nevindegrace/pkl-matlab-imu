@@ -28,9 +28,9 @@ Tulis yang benar terjadi. Percobaan gagal tetap kerja yang sah, dan justru menun
 
 | Bulan | Penyusun | Catatan harian ditutup | Logbook selesai |
 | --- | --- | --- | --- |
-| Januari | Ketua (K-04) | 30 Januari | 31 Januari |
-| Februari | Anggota 2 (D-08) | 27 Februari | 28 Februari |
-| Maret | Anggota 3 (S-11) | 25 Maret | 26 Maret |
+| Januari | Sandy (Sandy-04) | 30 Januari | 31 Januari |
+| Februari | Keiza (Keiza-08) | 27 Februari | 28 Februari |
+| Maret | Bimo (Bimo-11) | 25 Maret | 26 Maret |
 
 1. **Kumpulkan.** Penyusun mengingatkan semua anggota melengkapi catatan harian.
 2. **Rapat evaluasi 1 jam.** Buka dasbor, bahas tiket yang telat, lalu isi `logbook/evaluasi/2027-01.md` bersama. Ada empat pertanyaan yang tinggal dijawab.

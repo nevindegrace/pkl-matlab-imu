@@ -13,11 +13,11 @@ Dikerjakan satu kali, sekitar 30 menit.
 
 1. Buka tab **Actions**. Kalau ada tombol untuk mengaktifkan workflow, klik.
 2. Di kiri, klik **1. Siapkan tiket**.
-3. Klik **Run workflow**, isi nama dan username kedua anggota, klik tombol hijau **Run workflow**.
+3. Klik **Run workflow**, isi username GitHub Bimo dan Keiza, klik tombol hijau **Run workflow**.
 4. Tunggu sekitar 2 menit sampai muncul centang hijau.
 5. Buka tab **Issues**. Ada 34 tiket (33 wajib dan 1 opsional) dan satu dasbor progres.
 
-Kalau undangan baru diterima setelah langkah ini, jalankan workflow yang sama sekali lagi. Tiket tidak akan dobel dan centang yang sudah ada tidak hilang. Yang diperbarui hanya nama dan penugasannya.
+Kalau undangan baru diterima setelah langkah ini, jalankan workflow yang sama sekali lagi. Tiket tidak akan dobel dan centang yang sudah ada tidak hilang. Yang diperbarui hanya nama, peran, dan penugasannya.
 
 Kalau workflow gagal dengan pesan izin, buka Settings, Actions, General, Workflow permissions, pilih **Read and write permissions**, simpan, lalu ulangi.
 

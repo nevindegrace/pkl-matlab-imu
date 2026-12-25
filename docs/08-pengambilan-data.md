@@ -34,11 +34,11 @@ Setiap rekaman ditambah diam 5 detik di awal dan 5 detik di akhir. Bagian itu di
 
 | Bulan | Target | Batas | Tiket |
 | --- | --- | --- | --- |
-| Januari | Protokol siap, posisi HP benar, gelombang 1 selesai: 18 rekaman (3 orang x 6 gerakan) | 31 Januari | S-02, S-04 |
-| Februari, minggu 5 | Semua rekaman gelombang 1 lolos pemeriksaan mutu, yang rusak direkam ulang | 7 Februari | S-05 |
-| Februari, minggu 6 | Gelombang 2 selesai di hari dan tempat berbeda, total 36 rekaman | 14 Februari | S-06 |
-| Februari, minggu 8 | 3 rekaman campuran untuk demo, satu per orang | 28 Februari | S-08 |
-| Maret | Tidak ada rekaman baru. Data dikunci supaya angka di README dan laporan tidak berubah | 1 Maret | K-09 |
+| Januari | Protokol siap, posisi HP benar, gelombang 1 selesai: 18 rekaman (3 orang x 6 gerakan) | 31 Januari | Bimo-02, Bimo-04 |
+| Februari, minggu 5 | Semua rekaman gelombang 1 lolos pemeriksaan mutu, yang rusak direkam ulang | 7 Februari | Bimo-05 |
+| Februari, minggu 6 | Gelombang 2 selesai di hari dan tempat berbeda, total 36 rekaman | 14 Februari | Bimo-06 |
+| Februari, minggu 8 | 3 rekaman campuran untuk demo, satu per orang | 28 Februari | Bimo-08 |
+| Maret | Tidak ada rekaman baru. Data dikunci supaya angka di README dan laporan tidak berubah | 1 Maret | Sandy-09 |
 
 ## Berapa banyak data yang didapat
 
@@ -60,7 +60,7 @@ Jumlah ini dipakai untuk menguji dan memperbaiki arah sumbu, bukan untuk melatih
 - [ ] Besar gravitasi rata rata antara 0,9 dan 1,1 g
 - [ ] Hanya berisi satu gerakan
 
-Dasbor menghitung otomatis rekaman yang tercatat di metadata dan berkasnya ada. Mutu rekamannya tetap diperiksa di tiket S-05.
+Dasbor menghitung otomatis rekaman yang tercatat di metadata dan berkasnya ada. Mutu rekamannya tetap diperiksa di tiket Bimo-05.
 
 ## Rekaman campuran untuk demo
 

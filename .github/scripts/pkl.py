@@ -36,11 +36,11 @@ LABEL = {
     "dasbor": ("5319E7", "Dasbor progres otomatis"),
     "kendala": ("D93F0B", "Ada yang mentok dan butuh bantuan"),
     "opsional": ("C5DEF5", "Tidak dihitung dalam progres"),
-    "ketua": ("FBCA04", "Anggota 1"),
-    "data": ("BFD4F2", "Anggota 2"),
-    "sensor": ("F9D0C4", "Anggota 3"),
+    "ketua": ("FBCA04", "Tiket Sandy"),
+    "data": ("BFD4F2", "Tiket Keiza"),
+    "sensor": ("F9D0C4", "Tiket Bimo"),
 }
-LABEL_ORANG = {"1": "ketua", "2": "data", "3": "sensor"}
+LABEL_ORANG = {"1": "ketua", "2": "sensor", "3": "data"}
 JUDUL_DASBOR = "Dasbor progres PKL (diperbarui otomatis)"
 
 
@@ -106,7 +106,7 @@ def tanggal(iso):
 
 
 def peninjau(pic):
-    return {"1": "2", "2": "3", "3": "1"}[pic]
+    return {"1": "3", "2": "1", "3": "2"}[pic]
 
 
 def badan_tiket(t, tim, nomor=None):
@@ -115,7 +115,7 @@ def badan_tiket(t, tim, nomor=None):
     syarat = ", ".join(ref(k) for k in t["butuh"]) or "tidak ada, bisa langsung dikerjakan"
     pic, tin = tim[t["pic"]], tim[peninjau(t["pic"])]
     sendiri = nomor.get(t["kode"], "NOMOR_TIKET")
-    isi = re.sub(r"\[\[([A-Z]-\w+)\]\]", lambda m: ref(m.group(1)), t["isi"])
+    isi = re.sub(r"\[\[([A-Za-z]+-\w+)\]\]", lambda m: ref(m.group(1)), t["isi"])
     isi = isi.replace("](docs/", f"]({WEB}/{REPO}/blob/main/docs/")
     return f"""<!-- kode:{t['kode']} -->
 | | |

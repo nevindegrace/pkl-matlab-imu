@@ -16,20 +16,20 @@ Submission dikirim paling lambat **Jumat 5 Maret 2027**, sebelum libur panjang N
 
 ## Jadwal
 
-| Minggu | Tanggal | Ketua (K) | Anggota 2 (D) | Anggota 3 (S) |
+| Minggu | Tanggal | Sandy (ketua) | Bimo | Keiza |
 | --- | --- | --- | --- | --- |
-| 1 | 4 sampai 10 Jan | Izin dan registrasi | Laptop dan dataset | Laptop dan MATLAB Mobile |
-| 2 | 11 sampai 17 Jan | Latihan GitHub, contoh CNN | Fungsi pembaca data | Protokol rekaman |
-| 3 | 18 sampai 24 Jan | Data untuk deep learning | Visualisasi data | Pengubah format rekaman |
-| 4 | 25 sampai 31 Jan | Training percobaan, **logbook Januari** | Baseline ML klasik | Rekaman gelombang 1 |
-| 5 | 1 sampai 7 Feb | Latih 1D CNN | Fitur buatan sendiri | Periksa mutu rekaman |
-| 6 | 8 sampai 14 Feb | Pilih model final | Alat penilai model | Rekaman gelombang 2 |
-| 7 | 15 sampai 21 Feb | Uji CNN di data HP | Uji ML klasik di data HP | Betulkan arah sumbu |
-| 8 | 22 sampai 28 Feb | Rakit main.mlx | Tes, **logbook Februari** | Grafik dan video demo |
-| 9 | 1 sampai 5 Mar | **Kirim ke MathWorks** | README | Uji salinan bersih |
+| 1 | 4 sampai 10 Jan | Izin dan registrasi | Laptop dan MATLAB Mobile | Laptop dan dataset |
+| 2 | 11 sampai 17 Jan | Latihan GitHub, contoh CNN | Protokol rekaman | Fungsi pembaca data |
+| 3 | 18 sampai 24 Jan | Data untuk deep learning | Pengubah format rekaman | Visualisasi data |
+| 4 | 25 sampai 31 Jan | Training percobaan, **logbook Januari** | Rekaman gelombang 1 | Baseline ML klasik |
+| 5 | 1 sampai 7 Feb | Latih 1D CNN | Periksa mutu rekaman | Fitur buatan sendiri |
+| 6 | 8 sampai 14 Feb | Pilih model final | Rekaman gelombang 2 | Alat penilai model |
+| 7 | 15 sampai 21 Feb | Uji CNN di data HP | Betulkan arah sumbu | Uji ML klasik di data HP |
+| 8 | 22 sampai 28 Feb | Rakit main.mlx | Grafik dan video demo | Tes, **logbook Februari** |
+| 9 | 1 sampai 5 Mar | **Kirim ke MathWorks** | Uji salinan bersih | README |
 | 10 | 6 sampai 15 Mar | Libur | Libur | Libur |
-| 11 | 16 sampai 21 Mar | Bab 1 dan 3 | Bab 2 dan 4 | Bab 3 dan 5 |
-| 12 | 22 sampai 28 Mar | **Laporan akhir** | Slide presentasi | **Logbook Maret** |
+| 11 | 16 sampai 21 Mar | Bab 1 dan 3 | Bab 3 dan 5 | Bab 2 dan 4 |
+| 12 | 22 sampai 28 Mar | **Laporan akhir** | **Logbook Maret** | Slide presentasi |
 | Cadangan | 29 sampai 31 Mar | Revisi dosen | Revisi dosen | Revisi dosen |
 
 Tanggal merah lain yang sudah diperhitungkan: 5 Januari (Isra Mikraj), 5 dan 6 Februari (Imlek), 25 dan 26 Maret (Wafat Yesus Kristus). [Sumber SKB libur 2027](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027)
@@ -43,8 +43,8 @@ Tanggal merah lain yang sudah diperhitungkan: 5 Januari (Isra Mikraj), 5 dan 6 F
 | MATLAB atau MATLAB Online | Menulis dan menjalankan kode | Lisensi kampus, atau versi basic gratis dengan batas jam | Semua |
 | Statistics and Machine Learning Toolbox | Model klasik dan grafik evaluasi | Ikut lisensi MATLAB | Semua |
 | Deep Learning Toolbox | 1D CNN dan BiLSTM | Ikut lisensi MATLAB | Semua, karena main.mlx memakainya |
-| MATLAB Mobile dan MATLAB Drive | Merekam sensor HP | Gratis | Semua, dikelola Anggota 3 |
-| Strap pinggang | Menahan HP saat merekam | Perkiraan Rp75.000, satu untuk bertiga | Anggota 3 |
+| MATLAB Mobile dan MATLAB Drive | Merekam sensor HP | Gratis | Semua, dikelola Bimo |
+| Strap pinggang | Menahan HP saat merekam | Perkiraan Rp75.000, satu untuk bertiga | Bimo |
 | Google Drive | Cadangan dan video | Gratis | Semua |
 
 ## Yang harus dipastikan sebelum 10 Januari

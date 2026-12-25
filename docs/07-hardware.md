@@ -4,13 +4,13 @@ Proyek ini tidak mewajibkan hardware khusus. HP sudah berisi sensor IMU, jadi HP
 
 ## Dikerjakan satu orang atau bersama?
 
-**Satu penanggung jawab, tiga pelaksana rekaman.** Anggota 3 memegang alat, protokol, dan kode pembacaan sensor. Ketiga anggota tetap ikut merekam.
+**Satu penanggung jawab, tiga pelaksana rekaman.** Bimo memegang alat, protokol, dan kode pembacaan sensor. Ketiga anggota tetap ikut merekam.
 
 | Pekerjaan | Siapa | Alasan |
 | --- | --- | --- |
-| Pengaturan sensor, protokol, dan kode pembaca | Anggota 3 saja | Satu cara pakai. Kalau tiga orang mengatur sendiri, datanya tidak seragam |
+| Pengaturan sensor, protokol, dan kode pembaca | Bimo saja | Satu cara pakai. Kalau tiga orang mengatur sendiri, datanya tidak seragam |
 | Direkam saat bergerak | Ketiganya | Model perlu diuji pada orang yang berbeda |
-| Memeriksa kode pembaca | Ketua sebagai peninjau | Kalau Anggota 3 berhalangan, ada orang kedua yang paham |
+| Memeriksa kode pembaca | Sandy sebagai peninjau | Kalau Bimo berhalangan, ada orang kedua yang paham |
 
 ## Kesepakatan antarbagian
 
@@ -25,17 +25,17 @@ Hardware dan model dihubungkan oleh satu format. Selama format ini dipatuhi, sen
 
 ## Urutan integrasi
 
-1. Baca sensor saat diam. Salah satu sumbu harus sekitar 9,8 m/s^2 (S-01).
-2. Tentukan posisi dan arah pemasangan (S-02).
-3. Ubah ke format kesepakatan (S-03).
-4. Uji dengan penebak palsu, untuk memastikan jalurnya benar sebelum model dipasang (S-05).
-5. Betulkan arah sumbu (S-07).
-6. Pasang model asli (K-07 dan D-07).
-7. Rakit di main.mlx (K-08).
+1. Baca sensor saat diam. Salah satu sumbu harus sekitar 9,8 m/s^2 (Bimo-01).
+2. Tentukan posisi dan arah pemasangan (Bimo-02).
+3. Ubah ke format kesepakatan (Bimo-03).
+4. Uji dengan penebak palsu, untuk memastikan jalurnya benar sebelum model dipasang (Bimo-05).
+5. Betulkan arah sumbu (Bimo-07).
+6. Pasang model asli (Sandy-07 dan Keiza-07).
+7. Rakit di main.mlx (Sandy-08).
 
 ## Opsional: Arduino Uno dan MPU6050
 
-Dikerjakan di tiket S-11X, hanya kalau tiga syarat ini terpenuhi: tiket wajib Anggota 3 tidak ada yang telat, komponennya sudah ada, dan ketua setuju. Kalau ragu, lewati. Proyek tetap memenuhi requirement tanpa bagian ini.
+Dikerjakan di tiket Bimo-11X, hanya kalau tiga syarat ini terpenuhi: tiket wajib Bimo tidak ada yang telat, komponennya sudah ada, dan ketua setuju. Kalau ragu, lewati. Proyek tetap memenuhi requirement tanpa bagian ini.
 
 | Kaki MPU6050 | Arduino Uno |
 | --- | --- |

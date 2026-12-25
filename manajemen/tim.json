@@ -2,16 +2,16 @@
   "1": {
     "nama": "Sandy",
     "github": "nevindegrace",
-    "peran": "Ketua, deep learning dan integrasi"
+    "peran": "Ketua, fleksibel di hardware, sensor, dan data"
   },
   "2": {
-    "nama": "Anggota 2",
+    "nama": "Bimo",
     "github": "",
-    "peran": "Data, ML klasik dan evaluasi"
+    "peran": "Hardware dan sensor"
   },
   "3": {
-    "nama": "Anggota 3",
+    "nama": "Keiza",
     "github": "",
-    "peran": "Sensor HP, pengujian lapangan dan hardware"
+    "peran": "Data"
   }
 }
